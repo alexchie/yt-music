@@ -6,7 +6,10 @@
     "title": "soft rain sunday, staying in on the boucle sofa ☔ cozy lofi beats for doing nothing",
     "privacy": "public",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-25T05:16:48+00:00"
+    "uploaded_at": "2026-10-25T05:16:48+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-10-26_am_Stone-and-Ink_en_description.txt",
@@ -18,7 +21,10 @@
     "privacy": "private",
     "publish_at": "2026-10-26T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-25T20:06:03+00:00"
+    "uploaded_at": "2026-10-25T20:06:03+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-10-26_am_Stone-and-Ink_zh_description.txt",
@@ -30,7 +36,10 @@
     "privacy": "private",
     "publish_at": "2026-10-26T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-25T20:06:22+00:00"
+    "uploaded_at": "2026-10-25T20:06:22+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-10-26_pm_Rainy-Sunday-Sofa_en_description.txt",
@@ -42,7 +51,10 @@
     "privacy": "private",
     "publish_at": "2026-10-26T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-25T20:06:36+00:00"
+    "uploaded_at": "2026-10-25T20:06:36+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-10-26_pm_Rainy-Sunday-Sofa_zh_description.txt",
@@ -54,7 +66,10 @@
     "privacy": "private",
     "publish_at": "2026-10-26T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-25T20:06:49+00:00"
+    "uploaded_at": "2026-10-25T20:06:49+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-10-27_am_Candlelit-October-Night_en_description.txt",
@@ -66,7 +81,8 @@
     "privacy": "private",
     "publish_at": "2026-10-27T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-26T22:05:46+00:00"
+    "uploaded_at": "2026-10-26T22:05:46+00:00",
+    "playlists": "failed: The operation was aborted."
   },
   {
     "file": "2026-10-27_am_Candlelit-October-Night_zh_description.txt",
@@ -1639,5 +1655,57 @@
     "publish_at": "2026-11-28T20:00:00+08:00",
     "thumbnail": "set",
     "uploaded_at": "2026-11-28T00:53:57+00:00"
+  },
+  {
+    "file": "2026-11-29_am_Evergreen-Sunday_en_description.txt",
+    "video_file": "2026-11-29_am_Evergreen-Sunday.mp4",
+    "lang": "en",
+    "video_id": "7kl9fwHFWZQ",
+    "url": "https://youtu.be/7kl9fwHFWZQ",
+    "title": "calm winter lofi 🌲 evergreen and sage on the first wintry sunday | beats to slow down",
+    "privacy": "private",
+    "publish_at": "2026-11-29T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-28T23:03:52+00:00",
+    "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-11-29_am_Evergreen-Sunday_zh_description.txt",
+    "video_file": "2026-11-29_am_Evergreen-Sunday.mp4",
+    "lang": "zh",
+    "video_id": "1MLa4ExZIhA",
+    "url": "https://youtu.be/1MLa4ExZIhA",
+    "title": "第一個有冬意的週日 🌲 平靜 lofi｜一小時",
+    "privacy": "private",
+    "publish_at": "2026-11-29T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-28T23:04:00+00:00",
+    "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-11-29_pm_Autumn-Picnic_en_description.txt",
+    "video_file": "2026-11-29_pm_Autumn-Picnic.mp4",
+    "lang": "en",
+    "video_id": "Z9XkwwsmhnM",
+    "url": "https://youtu.be/Z9XkwwsmhnM",
+    "title": "autumn picnic 🧺 light outdoor lofi",
+    "privacy": "private",
+    "publish_at": "2026-11-29T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-28T23:04:09+00:00",
+    "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-11-29_pm_Autumn-Picnic_zh_description.txt",
+    "video_file": "2026-11-29_pm_Autumn-Picnic.mp4",
+    "lang": "zh",
+    "video_id": "hpp0BZzBkB0",
+    "url": "https://youtu.be/hpp0BZzBkB0",
+    "title": "秋日野餐 lofi 🧺 戶外放鬆歌單｜一小時輕快純音樂",
+    "privacy": "private",
+    "publish_at": "2026-11-29T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-28T23:04:18+00:00",
+    "playlists": "failed: The operation was aborted."
   }
 ]
