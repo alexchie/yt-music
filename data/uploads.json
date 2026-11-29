@@ -82,7 +82,10 @@
     "publish_at": "2026-10-27T08:00:00+08:00",
     "thumbnail": "set",
     "uploaded_at": "2026-10-26T22:05:46+00:00",
-    "playlists": "failed: The operation was aborted."
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-27_am_Candlelit-October-Night_zh_description.txt",
@@ -94,7 +97,8 @@
     "privacy": "private",
     "publish_at": "2026-10-27T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-26T22:05:56+00:00"
+    "uploaded_at": "2026-10-26T22:05:56+00:00",
+    "playlists": "failed: The operation was aborted."
   },
   {
     "file": "2026-10-27_pm_Autumn-Caf-Corner_en_description.txt",
@@ -106,7 +110,8 @@
     "privacy": "private",
     "publish_at": "2026-10-27T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-26T22:06:07+00:00"
+    "uploaded_at": "2026-10-26T22:06:07+00:00",
+    "playlists": "failed: The operation was aborted."
   },
   {
     "file": "2026-10-27_pm_Autumn-Caf-Corner_zh_description.txt",
@@ -118,7 +123,11 @@
     "privacy": "private",
     "publish_at": "2026-10-27T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-26T22:06:16+00:00"
+    "uploaded_at": "2026-10-26T22:06:16+00:00",
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-28_am_Pumpkin-Spice-Pause_en_description.txt",
@@ -130,7 +139,11 @@
     "privacy": "private",
     "publish_at": "2026-10-28T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:44:33+00:00"
+    "uploaded_at": "2026-10-27T21:44:33+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-28_am_Pumpkin-Spice-Pause_zh_description.txt",
@@ -142,7 +155,11 @@
     "privacy": "private",
     "publish_at": "2026-10-28T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:44:41+00:00"
+    "uploaded_at": "2026-10-27T21:44:41+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-28_pm_Midnight-Desk_en_description.txt",
