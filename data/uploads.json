@@ -98,7 +98,10 @@
     "publish_at": "2026-10-27T08:00:00+08:00",
     "thumbnail": "set",
     "uploaded_at": "2026-10-26T22:05:56+00:00",
-    "playlists": "failed: The operation was aborted."
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-27_pm_Autumn-Caf-Corner_en_description.txt",
@@ -111,7 +114,10 @@
     "publish_at": "2026-10-27T20:00:00+08:00",
     "thumbnail": "set",
     "uploaded_at": "2026-10-26T22:06:07+00:00",
-    "playlists": "failed: The operation was aborted."
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-27_pm_Autumn-Caf-Corner_zh_description.txt",
@@ -171,7 +177,10 @@
     "privacy": "private",
     "publish_at": "2026-10-28T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:44:52+00:00"
+    "uploaded_at": "2026-10-27T21:44:52+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-10-28_pm_Midnight-Desk_zh_description.txt",
@@ -183,7 +192,10 @@
     "privacy": "private",
     "publish_at": "2026-10-28T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:45:00+00:00"
+    "uploaded_at": "2026-10-27T21:45:00+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-10-29_am_Last-Warm-Days_en_description.txt",
@@ -195,7 +207,11 @@
     "privacy": "private",
     "publish_at": "2026-10-29T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-28T21:58:04+00:00"
+    "uploaded_at": "2026-10-28T21:58:04+00:00",
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-29_am_Last-Warm-Days_zh_description.txt",
@@ -207,7 +223,11 @@
     "privacy": "private",
     "publish_at": "2026-10-29T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-28T21:58:11+00:00"
+    "uploaded_at": "2026-10-28T21:58:11+00:00",
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-29_pm_Ginkgo-Avenue_en_description.txt",
@@ -1724,5 +1744,67 @@
     "thumbnail": "set",
     "uploaded_at": "2026-11-28T23:04:18+00:00",
     "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-11-30_am_Last-Page-of-November_en_description.txt",
+    "video_file": "2026-11-30_am_Last-Page-of-November.mp4",
+    "lang": "en",
+    "video_id": "uUwKxXacJXQ",
+    "url": "https://youtu.be/uUwKxXacJXQ",
+    "title": "minimal focus lofi 🗒 the last page of november | beats to finish the month calmly",
+    "privacy": "private",
+    "publish_at": "2026-11-30T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:29+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
+  },
+  {
+    "file": "2026-11-30_am_Last-Page-of-November_zh_description.txt",
+    "video_file": "2026-11-30_am_Last-Page-of-November.mp4",
+    "lang": "zh",
+    "video_id": "wSiQMuuZQbQ",
+    "url": "https://youtu.be/wSiQMuuZQbQ",
+    "title": "十一月的最後一頁 📖 極簡 lofi｜一小時純音樂",
+    "privacy": "private",
+    "publish_at": "2026-11-30T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:37+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
+  },
+  {
+    "file": "2026-11-30_pm_Vintage-Coffee-Van_en_description.txt",
+    "video_file": "2026-11-30_pm_Vintage-Coffee-Van.mp4",
+    "lang": "en",
+    "video_id": "XVsn-NuUwyo",
+    "url": "https://youtu.be/XVsn-NuUwyo",
+    "title": "vintage coffee van ☕ road trip chill lofi",
+    "privacy": "private",
+    "publish_at": "2026-11-30T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:46+00:00",
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
+  },
+  {
+    "file": "2026-11-30_pm_Vintage-Coffee-Van_zh_description.txt",
+    "video_file": "2026-11-30_pm_Vintage-Coffee-Van.mp4",
+    "lang": "zh",
+    "video_id": "eV8iXB-ajUo",
+    "url": "https://youtu.be/eV8iXB-ajUo",
+    "title": "復古咖啡車 lofi ☕ 公路旅行歌單｜一小時 chill 純音樂",
+    "privacy": "private",
+    "publish_at": "2026-11-30T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:58+00:00",
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   }
 ]
