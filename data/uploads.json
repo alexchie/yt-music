@@ -331,7 +331,11 @@
     "privacy": "private",
     "publish_at": "2026-10-31T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:52:35+00:00"
+    "uploaded_at": "2026-10-30T21:52:35+00:00",
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-31_am_Hallows-Eve-at-Home_zh_description.txt",
@@ -343,7 +347,11 @@
     "privacy": "private",
     "publish_at": "2026-10-31T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:52:51+00:00"
+    "uploaded_at": "2026-10-30T21:52:51+00:00",
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-31_pm_Morning-Balcony_en_description.txt",
@@ -355,7 +363,10 @@
     "privacy": "private",
     "publish_at": "2026-10-31T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:53:04+00:00"
+    "uploaded_at": "2026-10-30T21:53:04+00:00",
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
   },
   {
     "file": "2026-10-31_pm_Morning-Balcony_zh_description.txt",
@@ -367,7 +378,10 @@
     "privacy": "private",
     "publish_at": "2026-10-31T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:53:23+00:00"
+    "uploaded_at": "2026-10-30T21:53:23+00:00",
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   },
   {
     "file": "2026-11-01_am_Hello-November_en_description.txt",
@@ -379,7 +393,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:41:20+00:00"
+    "uploaded_at": "2026-10-31T20:41:20+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-01_am_Hello-November_zh_description.txt",
@@ -391,7 +409,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:41:32+00:00"
+    "uploaded_at": "2026-10-31T20:41:32+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-01_pm_Mountain-Cabin-Fire_en_description.txt",
@@ -1825,6 +1847,62 @@
     "uploaded_at": "2026-11-29T23:21:58+00:00",
     "playlists": [
       "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
+  },
+  {
+    "file": "2026-12-01_am_Hello-December_en_description.txt",
+    "video_file": "2026-12-01_am_Hello-December.mp4",
+    "lang": "en",
+    "video_id": "wj3yqVuIwXE",
+    "url": "https://youtu.be/wj3yqVuIwXE",
+    "title": "december lofi ❄ hello winter | bright beats for the first day of december",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:56:22+00:00",
+    "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-12-01_am_Hello-December_zh_description.txt",
+    "video_file": "2026-12-01_am_Hello-December.mp4",
+    "lang": "zh",
+    "video_id": "xMVGG2mITAM",
+    "url": "https://youtu.be/xMVGG2mITAM",
+    "title": "你好十二月 ❄️ 冬日早晨 lofi｜新的一個月",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:56:37+00:00",
+    "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-12-01_pm_Cat-on-the-Windowsill_en_description.txt",
+    "video_file": "2026-12-01_pm_Cat-on-the-Windowsill.mp4",
+    "lang": "en",
+    "video_id": "G54eO8iwV6I",
+    "url": "https://youtu.be/G54eO8iwV6I",
+    "title": "cat on the windowsill 🐈 lazy afternoon lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-01T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:56:57+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
+  },
+  {
+    "file": "2026-12-01_pm_Cat-on-the-Windowsill_zh_description.txt",
+    "video_file": "2026-12-01_pm_Cat-on-the-Windowsill.mp4",
+    "lang": "zh",
+    "video_id": "9r5vbTEmaLM",
+    "url": "https://youtu.be/9r5vbTEmaLM",
+    "title": "窗台上的貓 🐈 慵懶午後 lofi｜一小時療癒純音樂",
+    "privacy": "private",
+    "publish_at": "2026-12-01T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:57:20+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
     ]
   }
 ]
