@@ -425,7 +425,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:41:56+00:00"
+    "uploaded_at": "2026-10-31T20:41:56+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-01_pm_Mountain-Cabin-Fire_zh_description.txt",
@@ -437,7 +441,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:42:18+00:00"
+    "uploaded_at": "2026-10-31T20:42:18+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-02_am_Grey-Sky-Focus_en_description.txt",
@@ -449,7 +457,11 @@
     "privacy": "private",
     "publish_at": "2026-11-02T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:14+00:00"
+    "uploaded_at": "2026-11-01T21:34:14+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-02_am_Grey-Sky-Focus_zh_description.txt",
@@ -461,7 +473,11 @@
     "privacy": "private",
     "publish_at": "2026-11-02T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:23+00:00"
+    "uploaded_at": "2026-11-01T21:34:23+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-02_pm_City-Lights-Window_en_description.txt",
@@ -473,7 +489,10 @@
     "privacy": "private",
     "publish_at": "2026-11-02T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:37+00:00"
+    "uploaded_at": "2026-11-01T21:34:37+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-02_pm_City-Lights-Window_zh_description.txt",
@@ -485,7 +504,10 @@
     "privacy": "private",
     "publish_at": "2026-11-02T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:49+00:00"
+    "uploaded_at": "2026-11-01T21:34:49+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-03_am_November-Rain-Loft_en_description.txt",
