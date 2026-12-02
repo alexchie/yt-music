@@ -27,11 +27,23 @@ CALLS_TO_ACTION_ZH = [
     "想要更多這樣的慢時光，就訂閱吧。也告訴我們：今天喝咖啡還是喝茶？",
 ]
 
+CALLS_TO_ACTION_JA = [
+    "この時間がそばにいられたら、高評価とチャンネル登録をお願いします。毎日新しい lofi プレイリストを届けます。いま何をしながら聴いているか、コメントで教えてください。",
+    "チャンネル登録で、毎日新しい lofi が届きます。そちらの今日のお天気も、よかったらコメントで教えてください。",
+    "高評価とチャンネル登録が、この小さな部屋をもっと多くの人に届けてくれます。今日は何をしていますか？コメントで教えてください。",
+    "毎日新しい lofi プレイリストを公開しています。明日の分を見逃さないようにチャンネル登録を。いま何をしているか、コメントでシェアしてください。",
+    "ここで過ごしてくれてありがとう。高評価・チャンネル登録、そしてどこで聴いているか（机、ソファ、電車の中…）コメントで教えてください。",
+    "こんなゆっくりした時間がもっとほしい人は、チャンネル登録を。今日はコーヒー派？紅茶派？",
+]
+
+BASE_TAGS_JA = ["lofi", "作業用BGM", "勉強用BGM", "カフェBGM", "睡眠用BGM", "チル", "ローファイ", "リラックス 音楽", "集中 BGM", "lofi hip hop"]
+
 BASE_TAGS_ZH = ["lofi", "lofi 中文", "讀書音樂", "放鬆音樂", "專注音樂", "純音樂", "lofi 歌單", "一小時 lofi", "chill beats"]
 
 LABELS = {
     "en": {"tracklist": "Tracklist", "photo": "Background photo"},
     "zh": {"tracklist": "曲目", "photo": "背景照片"},
+    "ja": {"tracklist": "曲リスト", "photo": "背景写真"},
 }
 
 # Added after each theme's own tags; YouTube allows about 500 characters in total.
@@ -59,10 +71,10 @@ def pool_remaining(pool, used_titles):
 
 
 def localized(theme, lang):
-    """The theme's text in one language. Chinese falls back to English for missing fields."""
+    """The theme's text in one language ("zh", "ja" blocks); missing fields fall back to English."""
     if lang == "en":
         return theme
-    return {**theme, **theme.get("zh", {})}
+    return {**theme, **theme.get(lang, {})}
 
 
 def for_date(themes, today):
@@ -75,14 +87,16 @@ def remaining(themes, today):
 
 
 def call_to_action(today, lang="en"):
-    return random.Random(today.toordinal()).choice(CALLS_TO_ACTION_ZH if lang == "zh" else CALLS_TO_ACTION)
+    options = {"zh": CALLS_TO_ACTION_ZH, "ja": CALLS_TO_ACTION_JA}.get(lang, CALLS_TO_ACTION)
+    return random.Random(today.toordinal()).choice(options)
 
 
 def all_tags(theme, lang="en"):
-    """The theme's own tags, then generic ones; Chinese videos also keep the English tags."""
+    """The theme's own tags, then generic ones; Chinese and Japanese videos also keep the English tags."""
     own = theme["tags"]
-    if lang == "zh":
-        own = theme.get("zh", {}).get("tags", []) + BASE_TAGS_ZH + theme["tags"]
+    if lang in ("zh", "ja"):
+        base = BASE_TAGS_ZH if lang == "zh" else BASE_TAGS_JA
+        own = theme.get(lang, {}).get("tags", []) + base + theme["tags"]
     tags, length = [], 0
     for tag in own + BASE_TAGS:
         if tag.lower() in (t.lower() for t in tags) or length + len(tag) + 1 > 480:
@@ -113,6 +127,15 @@ def fallback(today, evening=False):
             "description": "暖暖的燈光、喇叭裡的 lofi，還有一個小時哪裡都不用去。\n\n"
                            "一小時純音樂 lofi，沒有人聲，適合讀書、在家工作或慢慢喝杯咖啡。",
             "hashtags": ["#lofi", "#讀書音樂", "#放鬆音樂"],
+            "tags": [],
+        },
+        "ja": {
+            "cover_title": "夜の lofi" if evening else "カフェの lofi",
+            "cover_subtitle": f"{today.month}月{today.day}日のプレイリスト",
+            "youtube_title": f"{'夜' if evening else 'カフェ'}の lofi 🎧 {today:%Y/%m/%d}｜作業用・勉強用BGM",
+            "description": "あたたかな灯り、スピーカーから流れる lofi、どこにも行かなくていい時間。\n\n"
+                           "歌のないインスト lofi。勉強や在宅ワーク、ゆっくりコーヒーを飲む時間に。",
+            "hashtags": ["#lofi", "#作業用BGM", "#勉強用BGM"],
             "tags": [],
         },
     }

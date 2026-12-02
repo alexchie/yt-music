@@ -1,5 +1,9 @@
 """The only kinds of picture allowed behind a cover, and the cover keywords.
 
+Since 2026-12 only one scene is used (ALLOWED_SCENES): a café with scenery behind it
+(sea, lake, mountains, river...). The other scenes stay defined so they can be turned
+back on by adding them to ALLOWED_SCENES.
+
 Every background must show one of these scenes: café, scenic spot, street,
 landscape, city landmark, records, hi-fi / speakers, or reading. A theme is
 matched to the scene its English text points at (e.g. "coffee" -> café); themes
@@ -13,6 +17,21 @@ import random
 import re
 
 SCENES = {
+    "cafe_view": {
+        "zh": "風景咖啡廳",
+        "queries": [
+            "cafe with a view", "seaside cafe", "lakeside cafe", "cafe sea view", "cafe overlooking the sea",
+            "mountain cafe", "cafe terrace lake", "cafe terrace sea", "riverside cafe", "cafe window view",
+            "coffee shop with a view", "cafe terrace mountains", "beach cafe", "harbour cafe",
+        ],
+        "words": ["cafe", "café", "caffe", "caffè", "coffee", "coffeehouse", "kaffee", "kahve", "espresso", "cafeteria"],
+        # ...and the name must also say there is scenery to look at.
+        "also": ["view", "views", "sea", "seaside", "ocean", "lake", "lakeside", "mountain", "mountains", "alps",
+                 "beach", "coast", "coastal", "bay", "river", "riverside", "harbour", "harbor", "fjord", "valley",
+                 "overlooking", "panorama", "panoramic", "waterfront", "seafront", "promenade", "cliff", "island",
+                 "canal", "hill", "hills", "sunset", "sunrise", "lagoon", "shore", "lakeshore", "pier", "marina"],
+        "triggers": [],
+    },
     "cafe": {
         "zh": "咖啡廳",
         "queries": ["cafe interior", "coffee shop interior", "cafe window", "coffee cup cafe table", "cafe terrace"],
@@ -63,6 +82,8 @@ SCENES = {
     },
 }
 
+ALLOWED_SCENES = ["cafe_view"]
+
 # Photos whose name says they are documents, artwork, space or military shots are never
 # backgrounds, whatever scene word they also contain.
 BLOCKED = [
@@ -91,12 +112,15 @@ def _hits(text, words):
 
 def scene_for(theme, seed):
     """The best-matching scene for the theme, or one picked by seed when nothing matches."""
+    if len(ALLOWED_SCENES) == 1:
+        return ALLOWED_SCENES[0]
     text = theme_text(theme)
-    scored = sorted(((_hits(text, s["triggers"]), i, key) for i, (key, s) in enumerate(SCENES.items())),
+    scored = sorted(((_hits(text, s["triggers"]), i, key) for i, (key, s) in enumerate(SCENES.items())
+                     if key in ALLOWED_SCENES),
                     key=lambda s: (-s[0], s[1]))
     if scored[0][0] > 0:
         return scored[0][2]
-    return random.Random(seed).choice(list(SCENES))
+    return random.Random(seed).choice(ALLOWED_SCENES)
 
 
 def queries(theme, scene):
@@ -122,7 +146,9 @@ def matches(title, scene):
     name = _name(title)
     if blocked(title):
         return False
-    return _hits(name, [w.strip() for w in SCENES[scene]["words"]]) > 0
+    if not _hits(name, [w.strip() for w in SCENES[scene]["words"]]):
+        return False
+    return not SCENES[scene].get("also") or _hits(name, SCENES[scene]["also"]) > 0
 
 
 # Big, searchable words for the Chinese cover. The first match becomes the
@@ -143,7 +169,7 @@ HOOKS_ZH_LATER = [
 ]
 SCENE_HOOK_ZH = {
     "cafe": "咖啡廳", "landmark": "旅行", "street": "街角", "scenery": "放空",
-    "city": "城市夜景", "vinyl": "黑膠", "audio": "Hi-Fi", "reading": "讀書",
+    "city": "城市夜景", "vinyl": "黑膠", "audio": "Hi-Fi", "reading": "讀書", "cafe_view": "咖啡廳",
 }
 STUDY_WORDS = ["study", "studying", "focus", "exam", "deep work", "lock in"]
 USES_ZH = ["讀書", "工作", "放鬆", "專注"]

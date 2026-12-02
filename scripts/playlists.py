@@ -18,7 +18,7 @@ from googleapiclient.errors import HttpError
 DATA = Path(__file__).resolve().parent.parent / "data"
 CONFIG = DATA / "playlists.json"
 IDS = DATA / "playlist_ids.json"
-LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en"}
+LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en", "ja": "ja"}
 
 
 class NeedsReauth(Exception):

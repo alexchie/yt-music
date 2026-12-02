@@ -25,9 +25,12 @@ import scenes
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 OPENVERSE_API = "https://api.openverse.org/v1/images/"
 USER_AGENT = "yt-music-daily/1.0 (https://github.com/alexchie/yt-music)"
-MIN_WIDTH = 1600
+# Only sharp, large originals: at least 2400 px wide, downloaded at 2560 px so the 1920 px
+# frame is a downscale (crisper than a 1:1 copy), and never smaller than the frame itself.
+MIN_WIDTH = 2400
+MIN_DOWNLOADED_WIDTH = 1920
 MIN_RATIO = 1.4  # wide enough to crop to 16:9 without losing most of the picture
-DOWNLOAD_WIDTH = 1920
+DOWNLOAD_WIDTH = 2560
 # These Openverse sources only hand out small previews (960-1024 px), never the original.
 SMALL_PREVIEW_SOURCES = {"rawpixel", "stocksnap"}
 
@@ -162,7 +165,7 @@ def fetch(theme, used_ids, out_dir, seed, scene):
                         real_width, real_height = img.size
                 except Exception:
                     real_width, real_height = 0, 1
-                if real_width < MIN_WIDTH or real_width / real_height < MIN_RATIO:
+                if real_width < MIN_DOWNLOADED_WIDTH or real_width / real_height < MIN_RATIO:
                     print(f"Skipped {result['url']}: {real_width}x{real_height}")
                     continue
                 print(f"Background from {name} ({query!r}): {result.get('title')} - {result['landing_url']}")
