@@ -73,6 +73,10 @@ jobs:
         id: make
         if: steps.todo.outputs.left != ''
         run: python scripts/make_video.py
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
 
       # Also after a failure part-way, so the videos that did finish are kept and recorded.
       - name: Upload to Google Drive

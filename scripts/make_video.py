@@ -34,6 +34,9 @@ ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "assets" / "fonts"
 # Chinese cover titles: LXGW WenKai TC (霞鶩文楷), a free OFL font (assets/fonts/OFL-LXGWWenKaiTC.txt).
 ZH_COVER_FONT = "LXGWWenKaiTC-Bold.ttf"
+# Japanese covers: Shippori Mincho (しっぽり明朝, OFL, assets/fonts/OFL-ShipporiMincho.txt), an elegant
+# serif in the same spirit as the English cover's Cormorant Garamond; same layout as English.
+JA_COVER_FONTS = {"title": "ShipporiMincho-SemiBold.ttf", "subtitle": "ShipporiMincho-Medium.ttf"}
 HISTORY = ROOT / "data" / "history.json"
 AUDIO_EXT = {".mp3", ".m4a", ".aac", ".wav", ".flac", ".ogg", ".opus"}
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp"}
@@ -112,6 +115,24 @@ def pick_background(cfg, history):
     return random.choice([p for p in images if last_used.get(p.name, -1) == oldest])
 
 
+def reuse_background(history, scene, work):
+    """When no new photo is found: download again the least recently used earlier photo of the
+    same scene (it passed the same checks), so the cover stays on-scene. None if there is none."""
+    earlier = [h for h in history if h.get("cover_scene") == scene and h.get("background_source")]
+    for h in sorted(earlier, key=lambda h: sum(1 for x in history if x.get("background") == h["background"]))[:3]:
+        source = dict(h["background_source"])
+        try:
+            data = fetch_background._get(source["image_url"], timeout=60)
+        except Exception as e:
+            print(f"Could not download {source['image_url']} again: {e}")
+            continue
+        path = work / "background_reused"
+        path.write_bytes(data)
+        print(f"Reusing an earlier {scene} photo: {source['title']}")
+        return {**source, "path": path}
+    return None
+
+
 def load_background(cfg, path):
     img = Image.open(path).convert("RGB")
     w, h = cfg["width"], cfg["height"]
@@ -121,7 +142,7 @@ def load_background(cfg, path):
     return img.crop((left, top, left + w, top + h)).convert("RGBA")
 
 
-def make_cover(bg, title, subtitle, out_path):
+def make_cover(bg, title, subtitle, out_path, lang="en"):
     w, h = bg.size
     img = bg.copy()
     # Soft dark glow in the centre so the text reads on the bright marble wall.
@@ -133,8 +154,12 @@ def make_cover(bg, title, subtitle, out_path):
 
     # CJK glyphs sit taller than the serif's, so they start smaller to clear the rule below.
     title_size = 170 if all(ord(c) < 0x2000 for c in title) else 128
-    title_font = fit(title, title_size, w * 0.78, lambda s: text_font(title, s, "CormorantGaramond.ttf", "SemiBold"))
-    sub_font = fit(subtitle, 58, w * 0.7, lambda s: text_font(subtitle, s, "CormorantGaramond-Italic.ttf", "Medium Italic"))
+    if lang == "ja":
+        title_font = fit(title, 132, w * 0.78, lambda s: font(JA_COVER_FONTS["title"], s))
+        sub_font = fit(subtitle, 56, w * 0.7, lambda s: font(JA_COVER_FONTS["subtitle"], s))
+    else:
+        title_font = fit(title, title_size, w * 0.78, lambda s: text_font(title, s, "CormorantGaramond.ttf", "SemiBold"))
+        sub_font = fit(subtitle, 58, w * 0.7, lambda s: text_font(subtitle, s, "CormorantGaramond-Italic.ttf", "Medium Italic"))
     draw_shadowed(img, (w / 2, h * 0.47), title, title_font, (255, 248, 236, 255), "mm", 180, 10)
     line_y = h * 0.56
     ImageDraw.Draw(img).line((w / 2 - 70, line_y, w / 2 + 70, line_y), fill=(236, 214, 170, 230), width=2)
@@ -287,33 +312,41 @@ def make_one(cfg, today, slot, video_cfg, tracks, theme, scheduled, history, use
 
     # One copyright-free photo from the web for the theme; the bundled images
     # are only a fallback when nothing suitable is found.
-    # The photo must show one of the allowed cover scenes (see scenes.py); the bundled
-    # record-player-and-speakers images are themselves on-scene.
+    # The photo must show one of the allowed cover scenes (see scenes.py: a café with a view);
+    # the bundled fallback images in backgrounds_dir show the same kind of place.
     # `slot` is the video's position in config.json "videos", so each video of the day gets
     # its own scene and photo search.
     slots = len(cfg["videos"])
-    scene = scenes.scene_for(theme, today.toordinal() * slots + slot)
+    scene = scenes.scene_for(theme, today.toordinal() + slot)  # rotates by day and slot
     print(f"Cover scene: {scene} ({scenes.SCENES[scene]['zh']})")
     fetched = fetch_background.fetch(theme, used_bg_ids, work, today.toordinal() * 10 + len(used_bg_ids), scene)
     if fetched:
         background, background_source = fetched
         used_bg_ids.add(background_source["id"])
     else:
-        background_source = None
-        scene = "vinyl"  # the bundled images all show a record player and speakers
-        background = ROOT / cfg["backgrounds_dir"] / theme.get("background", "")
-        if not background.is_file():
-            background = pick_background(cfg, history)
+        background_source = reuse_background(history, scene, work)
+        if background_source:
+            background = background_source.pop("path")
+        else:
+            background = ROOT / cfg["backgrounds_dir"] / theme.get("background", "")
+            if not background.is_file():
+                background = pick_background(cfg, history)
     print(f"Background: {background_source['credit'] if background_source else background.name}")
 
     base = f"{today:%Y-%m-%d}_{video_cfg['id']}_{slug(theme['cover_title'])}"
+    # A language other than English is only made when the theme has its own text for it, so a
+    # Japanese upload never goes out with English text.
+    langs = [lang for lang in cfg["languages"] if lang == "en" or lang in theme]
+    for lang in sorted(set(cfg["languages"]) - set(langs)):
+        print(f"::warning::Theme {theme['cover_title']!r} has no {lang!r} text; skipping the {lang} version")
     bg = load_background(cfg, background)
     # Chinese cover A/B test: keywords vs a full sentence, alternating by day and slot.
-    zh_variant = scenes.zh_cover_variant(today, slot)
-    zh_sentence = scenes.cover_sentence_zh(theme, scene, today.toordinal() * slots + slot) if zh_variant == "sentence" else None
-    print(f"Chinese cover: {zh_variant}{' - ' + zh_sentence if zh_sentence else ''}")
+    zh_variant = scenes.zh_cover_variant(today, slot) if "zh" in langs else None
+    zh_sentence = None if zh_variant != "sentence" else scenes.cover_sentence_zh(theme, scene, today.toordinal() * slots + slot)
+    if zh_variant:
+        print(f"Chinese cover: {zh_variant}{' - ' + zh_sentence if zh_sentence else ''}")
     covers = {}
-    for lang in cfg["languages"]:
+    for lang in langs:
         loc = themes.localized(theme, lang)
         covers[lang] = out_dir / f"{base}_{lang}_cover.jpg"
         if lang == "zh":
@@ -323,7 +356,7 @@ def make_one(cfg, today, slot, video_cfg, tracks, theme, scheduled, history, use
                 hook, uses = scenes.cover_keywords_zh(theme, scene)
                 make_cover_zh(bg, loc["cover_title"], hook, uses, covers[lang])
         else:
-            make_cover(bg, loc["cover_title"], loc["cover_subtitle"], covers[lang])
+            make_cover(bg, loc["cover_title"], loc["cover_subtitle"], covers[lang], lang)
 
     frames = []
     for i, name in enumerate(names):
@@ -335,7 +368,7 @@ def make_one(cfg, today, slot, video_cfg, tracks, theme, scheduled, history, use
     # Both language versions share this video, which opens on the English cover;
     # each upload gets its own language's cover as the thumbnail.
     cover_s = cfg["cover_seconds"]
-    segments = [(covers.get("en") or covers[cfg["languages"][0]], cover_s)]
+    segments = [(covers.get("en") or covers[langs[0]], cover_s)]
     for i, frame in enumerate(frames):
         start = max(switches[i], cover_s)
         end = switches[i + 1] if i + 1 < len(frames) else total
@@ -368,7 +401,7 @@ def make_one(cfg, today, slot, video_cfg, tracks, theme, scheduled, history, use
     ).isoformat()
     chapters = "\n".join(f"{timestamp(s)} {n}" for s, n in zip(switches, names))
     files, versions = [video.name], {}
-    for lang in cfg["languages"]:
+    for lang in langs:
         loc = themes.localized(theme, lang)
         labels = themes.LABELS[lang]
         credit = background_source["credit"].replace("Background photo", labels["photo"], 1) if background_source else ""

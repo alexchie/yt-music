@@ -12,6 +12,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
+LANG_NAMES = {"zh": "中文版", "en": "英文版", "ja": "日文版"}
 
 
 def main():
@@ -40,7 +41,7 @@ def main():
             warning += f"\n⚠️ 早上的主題庫只剩 {last['themes_remaining']} 天，請盡快補充 data/themes.json。\n"
         if last.get("pool_remaining", 99) < 14:
             warning += f"\n⚠️ 晚上的主題庫只剩 {last['pool_remaining']} 個，請盡快補充 data/themes_pool.json。\n"
-        subject = f"[YT Music] {today}｜{' / '.join(e.get('zh', {}).get('cover_title', e['cover_title']) for e in entries)}"
+        subject = f"[YT Music] {today}｜{' / '.join(e['cover_title'] for e in entries)}"
         parts = [
             f"今天共 {len(entries)} 支影片，每支各有中文版和英文版，檔案在 Google Drive「{folder}」資料夾。\n"
             f"音樂庫目前共 {last.get('library_size', '?')} 首。\n{warning}"
@@ -59,7 +60,7 @@ def main():
                 up = links.get(desc_file)
                 status = f"{up['url']}（{'已排程' if up.get('publish_at') else up['privacy']}）" if up else "尚未上傳"
                 parts.append(
-                    f"\n【{'中文版' if lang == 'zh' else '英文版'}】{status}\n"
+                    f"\n【{LANG_NAMES.get(lang, lang)}】{status}\n"
                     f"標題：{v['youtube_title']}\n\n說明：\n{v['description']}\n\n標籤：{', '.join(v['tags'])}\n"
                 )
         body = "".join(parts)
