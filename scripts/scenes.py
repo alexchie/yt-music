@@ -37,7 +37,7 @@ SCENES = {
         ],
         "words": ["living room", "lounge", "reading nook", "nook", "bedroom", "sofa", "couch", "armchair", "home",
                   "apartment", "interior", "room", "record player", "turntable"],
-        "exclude": ["hotel", "office", "bathroom", "kitchen", "store", "shop", "showroom", "restaurant"],
+        "exclude": ["hotel", "office", "bathroom", "kitchen", "store", "shop", "showroom", "restaurant", "tv", "television"],
         "triggers": [],
     },
     "moody_landscape": {
