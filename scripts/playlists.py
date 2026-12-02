@@ -19,7 +19,7 @@ from googleapiclient.errors import HttpError
 DATA = Path(__file__).resolve().parent.parent / "data"
 CONFIG = DATA / "playlists.json"
 IDS = DATA / "playlist_ids.json"
-LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en"}
+LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en", "ja": "ja"}
 # YouTube answers 409 "The operation was aborted" for a while after a playlist is created
 # (and sometimes for a video that was just uploaded); waiting and trying again fixes it.
 RETRY_WAITS = [10, 30, 60]

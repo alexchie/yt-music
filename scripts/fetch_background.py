@@ -1,17 +1,21 @@
 """Find one copyright-free photo for today's theme and download it.
 
-The photo must show one of the allowed cover scenes in scripts/scenes.py (café,
-scenic spot, street, landscape, city landmark, records, hi-fi, reading): only that
-scene's queries are searched, and a result whose file name doesn't name the scene
-(or names a document, artwork, space photo...) is skipped.
+The photo must show one of the allowed cover scenes in scripts/scenes.py (now: café
+interior, cozy home, cool dark landscape): only that scene's queries are searched, a
+result whose description doesn't name the scene (or names a document, portrait, food
+close-up...) is skipped, and landscapes must also look dark and cool once downloaded.
 
-Wikimedia Commons is searched first, then Openverse (which often times out from
-GitHub's runners). Only CC0 and public-domain images are used, so the video needs
-no on-screen credit; the source is still written into the YouTube description.
-Neither service needs an API key. Returns None (and the video falls back to the
-images in assets/backgrounds) when nothing suitable is found or both are unreachable.
+Sources, in order: Unsplash, Pexels and Pixabay (free API keys in the
+UNSPLASH_ACCESS_KEY, PEXELS_API_KEY and PIXABAY_API_KEY secrets; each is skipped without
+its key), then Wikimedia Commons and Openverse (no key, CC0 / public domain only).
+Unsplash, Pexels and Pixabay photos are free to use without on-screen credit under their
+own licenses; the source is still written into the YouTube
+description. Pixabay only counts when it hands out at least the 1920 px frame width
+(fullHDURL / imageURL need Pixabay's full API access; the standard key gives 1280 px).
+Returns None when nothing suitable is found or every source is unreachable.
 """
 import json
+import os
 import random
 import re
 import urllib.parse
@@ -22,18 +26,24 @@ from PIL import Image
 
 import scenes
 
+UNSPLASH_API = "https://api.unsplash.com/search/photos"
+PEXELS_API = "https://api.pexels.com/v1/search"
+PIXABAY_API = "https://pixabay.com/api/"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 OPENVERSE_API = "https://api.openverse.org/v1/images/"
 USER_AGENT = "yt-music-daily/1.0 (https://github.com/alexchie/yt-music)"
-MIN_WIDTH = 1600
+# Only sharp, large originals: at least 2400 px wide, downloaded at 2560 px so the 1920 px
+# frame is a downscale (crisper than a 1:1 copy), and never smaller than the frame itself.
+MIN_WIDTH = 2400
+MIN_DOWNLOADED_WIDTH = 1920
 MIN_RATIO = 1.4  # wide enough to crop to 16:9 without losing most of the picture
-DOWNLOAD_WIDTH = 1920
+DOWNLOAD_WIDTH = 2560
 # These Openverse sources only hand out small previews (960-1024 px), never the original.
 SMALL_PREVIEW_SOURCES = {"rawpixel", "stocksnap"}
 
 
-def _get(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+def _get(url, timeout=30, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
 
@@ -102,7 +112,94 @@ def search_openverse(query):
     } for r in results if r.get("source") not in SMALL_PREVIEW_SOURCES]
 
 
-SOURCES = [("Commons", search_commons), ("Openverse", search_openverse)]
+def _unsplash_headers():
+    return {"Authorization": f"Client-ID {os.environ['UNSPLASH_ACCESS_KEY']}", "Accept-Version": "v1"}
+
+
+def search_unsplash(query, pages=3):
+    """Up to 3 pages of 30, so used photos don't run the query dry. A new Unsplash app is in
+    "demo" mode (50 requests an hour), enough for a few videos a day."""
+    results = []
+    for page in range(1, pages + 1):
+        params = urllib.parse.urlencode({"query": query, "orientation": "landscape", "per_page": 30,
+                                         "content_filter": "high", "page": page})
+        data = json.loads(_get(f"{UNSPLASH_API}?{params}", timeout=20, headers=_unsplash_headers()))
+        results += data["results"]
+        if page >= data.get("total_pages", 0):
+            break
+    return [{
+        "id": f"unsplash:{r['id']}",
+        # Unsplash resizes on request; 2560 px wide, like the other sources.
+        "url": f"{r['urls']['raw']}&w={DOWNLOAD_WIDTH}&q=85&fm=jpg",
+        "width": r.get("width"),
+        "height": r.get("height"),
+        "title": " ".join(t for t in (r.get("alt_description"), r.get("description")) if t),
+        # The slug is a description too, e.g. "a-cafe-with-a-view-of-the-sea-AbC123".
+        "file_name": r.get("slug") or "",
+        "creator": (r.get("user") or {}).get("name", ""),
+        "license": "Unsplash License",
+        "source": "Unsplash",
+        "landing_url": (r.get("links") or {}).get("html"),
+        "download_location": (r.get("links") or {}).get("download_location"),
+    } for r in results]
+
+
+def search_pexels(query):
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return []
+    params = urllib.parse.urlencode({"query": query, "orientation": "landscape", "size": "large", "per_page": 40})
+    photos = json.loads(_get(f"{PEXELS_API}?{params}", timeout=20, headers={"Authorization": key}))["photos"]
+    return [{
+        "id": f"pexels:{p['id']}",
+        # Pexels resizes on request; 2560 px wide, like the Commons downloads.
+        "url": f"{p['src']['original']}?auto=compress&cs=tinysrgb&w={DOWNLOAD_WIDTH}",
+        "width": p.get("width"),
+        "height": p.get("height"),
+        "title": p.get("alt") or "",
+        # The page URL ends in a description, e.g. /photo/cafe-terrace-by-the-sea-123/.
+        "file_name": urllib.parse.urlparse(p.get("url", "")).path.replace("/", " "),
+        "creator": p.get("photographer", ""),
+        "license": "Pexels License",
+        "source": "Pexels",
+        "landing_url": p.get("url"),
+    } for p in photos]
+
+
+def search_pixabay(query):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return []
+    params = urllib.parse.urlencode({
+        "key": key, "q": query[:100], "image_type": "photo", "orientation": "horizontal",
+        "min_width": MIN_WIDTH, "safesearch": "true", "per_page": 50,
+    })
+    hits = json.loads(_get(f"{PIXABAY_API}?{params}", timeout=20))["hits"]
+    out = []
+    for h in hits:
+        url = h.get("imageURL") or h.get("fullHDURL")  # only with full API access
+        if not url:
+            continue
+        out.append({
+            "id": f"pixabay:{h['id']}",
+            "url": url,
+            "width": h.get("imageWidth"),
+            "height": h.get("imageHeight"),
+            "title": h.get("tags", ""),
+            "file_name": urllib.parse.urlparse(h.get("pageURL", "")).path.replace("/", " "),
+            "creator": h.get("user", ""),
+            "license": "Pixabay Content License",
+            "source": "Pixabay",
+            "landing_url": h.get("pageURL"),
+        })
+    if hits and not out:
+        print("Pixabay: results found, but this key only gets 1280 px previews (needs full API access)")
+    return out
+
+
+KEYS = {"Unsplash": "UNSPLASH_ACCESS_KEY", "Pexels": "PEXELS_API_KEY", "Pixabay": "PIXABAY_API_KEY"}
+SOURCES = [("Unsplash", search_unsplash), ("Pexels", search_pexels), ("Pixabay", search_pixabay),
+           ("Commons", search_commons), ("Openverse", search_openverse)]
 
 
 def on_scene(result, scene):
@@ -135,6 +232,9 @@ def fetch(theme, used_ids, out_dir, seed, scene):
     """Download one image of the scene for the theme. Returns (path, info dict) or None."""
     rng = random.Random(seed)
     for name, search in SOURCES:
+        if name in KEYS and not os.environ.get(KEYS[name]):
+            print(f"{name}: no {KEYS[name]} secret, skipped")
+            continue
         failures = 0
         for query in scenes.queries(theme, scene):
             try:
@@ -162,9 +262,18 @@ def fetch(theme, used_ids, out_dir, seed, scene):
                         real_width, real_height = img.size
                 except Exception:
                     real_width, real_height = 0, 1
-                if real_width < MIN_WIDTH or real_width / real_height < MIN_RATIO:
+                if real_width < MIN_DOWNLOADED_WIDTH or real_width / real_height < MIN_RATIO:
                     print(f"Skipped {result['url']}: {real_width}x{real_height}")
                     continue
+                if not scenes.tone_ok(path, scene):
+                    print(f"Skipped {result['url']}: not dark / cool enough for {scene}")
+                    continue
+                if result.get("download_location"):
+                    # Unsplash's API guidelines ask apps to report each photo they use.
+                    try:
+                        _get(result["download_location"], timeout=20, headers=_unsplash_headers())
+                    except Exception as e:
+                        print(f"Unsplash download report failed: {e}")
                 print(f"Background from {name} ({query!r}): {result.get('title')} - {result['landing_url']}")
                 return path, {
                     "id": result["id"],

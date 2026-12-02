@@ -2,8 +2,8 @@
   "music_dir": "music",
   "output_dir": "output",
   "backgrounds_dir": "assets/backgrounds",
-  "track_count_min": 8,
-  "track_count_max": 9,
+  "track_count_min": 15,
+  "track_count_max": 15,
   "crossfade_seconds": 4,
   "cover_seconds": 6,
   "width": 1920,
@@ -11,13 +11,18 @@
   "fps": 24,
   "timezone": "Asia/Taipei",
   "languages": [
-    "zh",
-    "en"
+    "en",
+    "ja"
   ],
   "videos": [
     {
       "id": "am",
       "publish": "08:00"
+    },
+    {
+      "id": "mid",
+      "publish": "14:00",
+      "from_pool": true
     },
     {
       "id": "pm",

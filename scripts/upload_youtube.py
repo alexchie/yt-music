@@ -7,8 +7,8 @@ description and tags, the matching cover as thumbnail, and a scheduled publish t
 (PUBLISH_AT) when that is still in the future. Uploads are recorded in
 data/uploads.json so the same version is never uploaded twice.
 
-Each upload is also added to themed playlists (see scripts/playlists.py), and every run
-adds a few older uploads that are not in a playlist yet, so the playlists fill up over time.
+After the uploads, each run adds up to BACKFILL_PER_RUN uploads that are not in a playlist
+yet (newest ones included) to themed playlists (see scripts/playlists.py), with the quota left.
 
 Needs env vars: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (see
 scripts/get_youtube_token.py), and optionally YT_PRIVACY (public / unlisted / private).
@@ -35,11 +35,13 @@ UPLOADS = ROOT / "data" / "uploads.json"
 HISTORY = ROOT / "data" / "history.json"
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 CATEGORY_MUSIC = "10"
-LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en"}
-MAX_PER_RUN = 4  # 4 uploads + thumbnails stay well inside the 10,000 unit daily quota
-# Older uploads added to playlists per run, 2 x 50 quota units each, on top of the new uploads
-# (4 x (1,600 upload + 50 thumbnail + 2 x 50 playlist) = 7,000 units). The workflow can run
-# twice in one quota day, and creating the 16 playlists the first time costs 800 more.
+LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en", "ja": "ja"}
+# 3 videos a day x 2 languages: 6 x (1,600 upload + 50 thumbnail) = 9,900 of the default
+# 10,000 daily units (reset at midnight Pacific time). Uploads stop cleanly if the quota runs
+# out; the rest stay pending and a later run of the workflow uploads them.
+MAX_PER_RUN = 6
+# Uploads are added to playlists (2 x 50 units each) only after all uploads of the run, with
+# whatever quota is left, so playlists never cost an upload; the rest wait for a later run.
 BACKFILL_PER_RUN = 6
 # A publish time closer than this is treated as "now": YouTube needs some lead time.
 MIN_LEAD = datetime.timedelta(minutes=15)
@@ -66,14 +68,15 @@ def parse_description_file(path):
 def pending(folder, done):
     """(video, description file, cover) for every language version not uploaded yet, oldest first."""
     out = []
-    for desc in sorted(folder.glob("*_description.txt")):
-        m = re.match(r"(.+)_(zh|en)_description\.txt$", desc.name)
+    for desc in folder.glob("*_description.txt"):
+        m = re.match(r"(.+)_([a-z]{2})_description\.txt$", desc.name)
         if not m or desc.name in done:
             continue
         video = folder / f"{m.group(1)}.mp4"
         if video.exists():
             out.append((video, desc, folder / f"{m.group(1)}_{m.group(2)}_cover.jpg"))
-    return out
+    # By publish time, so the earliest slot of the day goes up first when quota runs short.
+    return sorted(out, key=lambda job: (parse_description_file(job[1])["publish_at"] or datetime.datetime.min.replace(tzinfo=datetime.timezone.utc), job[1].name))
 
 
 def youtube_client():
@@ -163,7 +166,7 @@ def backfill_playlists(lists, uploads, history):
     """Add older uploads that are in no playlist yet, a few per run."""
     if lists.disabled:
         return
-    # Newest first, so a recent upload whose playlists failed is retried on the next run.
+    # Newest first, so today's uploads (or any whose playlists just failed) go in before the old backlog.
     todo = [u for u in reversed(uploads) if not isinstance(u.get("playlists"), list)][:BACKFILL_PER_RUN]
     if todo:
         print(f"Adding {len(todo)} older uploads to playlists")
@@ -195,7 +198,15 @@ def upload_all(youtube, lists, jobs, uploads, history, privacy):
         publish_at = meta["publish_at"] if meta["publish_at"] and meta["publish_at"] - now > MIN_LEAD else None
         when = f"scheduled for {publish_at.isoformat()}" if publish_at else privacy
         print(f"Uploading {desc.name} ({when}): {meta['title']}")
-        response = upload(youtube, video, meta, privacy, publish_at)
+        try:
+            response = upload(youtube, video, meta, privacy, publish_at)
+        except HttpError as e:
+            if "quota" not in str(e).lower() and "uploadLimitExceeded" not in str(e):
+                raise
+            left = len(jobs) - jobs.index((video, desc, cover))
+            print(f"::warning::YouTube daily limit reached ({e.reason}); {left} upload(s) left for a later run.")
+            lists.disabled = True  # no quota left for playlists either
+            return
         video_id = response["id"]
         actual_privacy = response.get("status", {}).get("privacyStatus", privacy)
         print(f"Uploaded: https://youtu.be/{video_id} ({actual_privacy})")
@@ -224,8 +235,7 @@ def upload_all(youtube, lists, jobs, uploads, history, privacy):
         }
         uploads.append(entry)
         # Save after every upload so a later failure never causes a duplicate.
-        save(uploads)
-        add_to_playlists(lists, entry, meta, history)
+        # Playlists come afterwards in backfill_playlists, which picks up this entry.
         save(uploads)
 
 

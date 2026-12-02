@@ -1,5 +1,9 @@
 """The only kinds of picture allowed behind a cover, and the cover keywords.
 
+Since 2026-12 the scenes in use (ALLOWED_SCENES) are an upscale café interior, a relaxed
+cozy home, and a cool, dark-toned landscape, taking turns video by video. The other
+scenes stay defined so they can be turned back on by adding them to ALLOWED_SCENES.
+
 Every background must show one of these scenes: café, scenic spot, street,
 landscape, city landmark, records, hi-fi / speakers, or reading. A theme is
 matched to the scene its English text points at (e.g. "coffee" -> café); themes
@@ -13,6 +17,58 @@ import random
 import re
 
 SCENES = {
+    "cafe_interior": {
+        "zh": "室內高質感咖啡廳",
+        "queries": [
+            "aesthetic cafe interior", "cozy cafe interior", "minimalist coffee shop interior", "cafe interior warm light",
+            "specialty coffee shop interior", "wooden cafe interior", "coffee shop interior design", "quiet cafe interior",
+        ],
+        "words": ["cafe", "café", "caffe", "caffè", "coffee", "coffeehouse", "kaffee", "espresso", "coffeeshop"],
+        "also": ["interior", "inside", "indoor", "indoors", "counter", "seating", "table", "tables", "chairs", "decor",
+                 "design", "cozy", "cosy", "wooden", "shelves", "window", "lamp", "lights", "minimalist", "aesthetic"],
+        "exclude": ["exterior", "storefront", "facade", "street", "outdoor", "outside", "sidewalk", "terrace"],
+        "triggers": [],
+    },
+    "cozy_home": {
+        "zh": "居家悠閒",
+        "queries": [
+            "cozy living room", "cozy reading nook", "living room record player", "cozy home interior",
+            "warm living room lamp", "cozy bedroom window", "scandinavian living room", "cozy armchair by window",
+        ],
+        "words": ["living room", "lounge", "reading nook", "nook", "bedroom", "sofa", "couch", "armchair", "home",
+                  "apartment", "interior", "room", "record player", "turntable"],
+        "exclude": ["hotel", "office", "bathroom", "kitchen", "store", "shop", "showroom", "restaurant", "tv", "television"],
+        "triggers": [],
+    },
+    "moody_landscape": {
+        "zh": "冷暗色系風景",
+        "queries": [
+            "moody landscape", "misty mountains", "foggy forest", "foggy lake", "blue hour lake", "moody ocean",
+            "misty fjord", "dark mountains clouds", "rainy forest", "mountain lake dusk",
+        ],
+        "words": ["landscape", "mountain", "mountains", "lake", "forest", "fog", "foggy", "mist", "misty", "sea", "ocean",
+                  "fjord", "valley", "hills", "coast", "river", "woods", "peak", "peaks", "clouds", "cloudy", "pine",
+                  "trees", "shore", "waves"],
+        "exclude": ["city", "street", "building", "buildings", "road", "car", "people", "person", "tent"],
+        # Checked on the downloaded photo: dark and on the cool (blue) side.
+        "tone": "cool_dark",
+        "triggers": [],
+    },
+    "cafe_view": {
+        "zh": "風景咖啡廳",
+        "queries": [
+            "cafe with a view", "seaside cafe", "lakeside cafe", "cafe sea view", "cafe overlooking the sea",
+            "mountain cafe", "cafe terrace lake", "cafe terrace sea", "riverside cafe", "cafe window view",
+            "coffee shop with a view", "cafe terrace mountains", "beach cafe", "harbour cafe",
+        ],
+        "words": ["cafe", "café", "caffe", "caffè", "coffee", "coffeehouse", "kaffee", "kahve", "espresso", "cafeteria"],
+        # ...and the name must also say there is scenery to look at.
+        "also": ["view", "views", "sea", "seaside", "ocean", "lake", "lakeside", "mountain", "mountains", "alps",
+                 "beach", "coast", "coastal", "bay", "river", "riverside", "harbour", "harbor", "fjord", "valley",
+                 "overlooking", "panorama", "panoramic", "waterfront", "seafront", "promenade", "cliff", "island",
+                 "canal", "hill", "hills", "sunset", "sunrise", "lagoon", "shore", "lakeshore", "pier", "marina"],
+        "triggers": [],
+    },
     "cafe": {
         "zh": "咖啡廳",
         "queries": ["cafe interior", "coffee shop interior", "cafe window", "coffee cup cafe table", "cafe terrace"],
@@ -63,6 +119,9 @@ SCENES = {
     },
 }
 
+# Alex (2026-12-02): upscale café interiors, relaxed cozy homes, or cool dark-toned landscapes.
+ALLOWED_SCENES = ["cafe_interior", "cozy_home", "moody_landscape"]
+
 # Photos whose name says they are documents, artwork, space or military shots are never
 # backgrounds, whatever scene word they also contain.
 BLOCKED = [
@@ -71,7 +130,10 @@ BLOCKED = [
     "document", "catalog", "scan", "scanned", "satellite", "nasa", "noaa", "rocket", "launch", "air force",
     "army", "navy", "military", "dpla", "met", "tomb", "cemetery", "grave", "accident", "rockslide",
     "crash", "protest", "screenshot", "tv series", "film", "dwarfs", "portrait", "x-ray", "microscope",
-    "patent", "blueprint", "orbiter", "spacecraft", "astronaut",
+    "patent", "blueprint", "orbiter", "ceremony", "ribbon", "for lease", "for sale",
+    # Covers are about the place: no close-ups of food or signs, no portraits of strangers.
+    "cake", "burger", "sandwich", "plate", "dessert", "tiramisu", "sign", "neon", "lamp", "close up", "close-up",
+    "woman", "man", "girl", "boy", "smiling", "posing", "selfie", "couple", "spacecraft", "astronaut",
 ]
 
 # Weather / time words that are added in front of a scene's queries when the theme has them.
@@ -91,12 +153,16 @@ def _hits(text, words):
 
 def scene_for(theme, seed):
     """The best-matching scene for the theme, or one picked by seed when nothing matches."""
+    if len(ALLOWED_SCENES) == 1:
+        return ALLOWED_SCENES[0]
     text = theme_text(theme)
-    scored = sorted(((_hits(text, s["triggers"]), i, key) for i, (key, s) in enumerate(SCENES.items())),
+    scored = sorted(((_hits(text, s["triggers"]), i, key) for i, (key, s) in enumerate(SCENES.items())
+                     if key in ALLOWED_SCENES),
                     key=lambda s: (-s[0], s[1]))
     if scored[0][0] > 0:
         return scored[0][2]
-    return random.Random(seed).choice(list(SCENES))
+    # No theme word decides it: take turns, so each scene comes up about as often.
+    return ALLOWED_SCENES[seed % len(ALLOWED_SCENES)]
 
 
 def queries(theme, scene):
@@ -117,12 +183,28 @@ def blocked(title):
     return bool(_hits(_name(title), BLOCKED) or re.search(r"\biss\d", _name(title)))
 
 
+def tone_ok(path, scene):
+    """For scenes with a "tone": is the photo dark and cool enough? (mean brightness, blue vs red)"""
+    if SCENES[scene].get("tone") != "cool_dark":
+        return True
+    from PIL import Image, ImageStat
+    with Image.open(path) as im:
+        small = im.convert("RGB").resize((160, 90))
+    r, g, b = ImageStat.Stat(small).mean
+    brightness = 0.299 * r + 0.587 * g + 0.114 * b
+    return brightness <= 115 and b >= r
+
+
 def matches(title, scene):
     """True when a photo's file name / title says it shows the scene and isn't a blocked kind."""
     name = _name(title)
     if blocked(title):
         return False
-    return _hits(name, [w.strip() for w in SCENES[scene]["words"]]) > 0
+    if not _hits(name, [w.strip() for w in SCENES[scene]["words"]]):
+        return False
+    if _hits(name, SCENES[scene].get("exclude", [])):
+        return False
+    return not SCENES[scene].get("also") or _hits(name, SCENES[scene]["also"]) > 0
 
 
 # Big, searchable words for the Chinese cover. The first match becomes the
@@ -143,7 +225,7 @@ HOOKS_ZH_LATER = [
 ]
 SCENE_HOOK_ZH = {
     "cafe": "咖啡廳", "landmark": "旅行", "street": "街角", "scenery": "放空",
-    "city": "城市夜景", "vinyl": "黑膠", "audio": "Hi-Fi", "reading": "讀書",
+    "city": "城市夜景", "vinyl": "黑膠", "audio": "Hi-Fi", "reading": "讀書", "cafe_view": "咖啡廳",
 }
 STUDY_WORDS = ["study", "studying", "focus", "exam", "deep work", "lock in"]
 USES_ZH = ["讀書", "工作", "放鬆", "專注"]

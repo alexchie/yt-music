@@ -82,7 +82,10 @@
     "publish_at": "2026-10-27T08:00:00+08:00",
     "thumbnail": "set",
     "uploaded_at": "2026-10-26T22:05:46+00:00",
-    "playlists": "failed: The operation was aborted."
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-27_am_Candlelit-October-Night_zh_description.txt",
@@ -94,7 +97,11 @@
     "privacy": "private",
     "publish_at": "2026-10-27T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-26T22:05:56+00:00"
+    "uploaded_at": "2026-10-26T22:05:56+00:00",
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-27_pm_Autumn-Caf-Corner_en_description.txt",
@@ -106,7 +113,11 @@
     "privacy": "private",
     "publish_at": "2026-10-27T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-26T22:06:07+00:00"
+    "uploaded_at": "2026-10-26T22:06:07+00:00",
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-27_pm_Autumn-Caf-Corner_zh_description.txt",
@@ -118,7 +129,11 @@
     "privacy": "private",
     "publish_at": "2026-10-27T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-26T22:06:16+00:00"
+    "uploaded_at": "2026-10-26T22:06:16+00:00",
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-28_am_Pumpkin-Spice-Pause_en_description.txt",
@@ -130,7 +145,11 @@
     "privacy": "private",
     "publish_at": "2026-10-28T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:44:33+00:00"
+    "uploaded_at": "2026-10-27T21:44:33+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-28_am_Pumpkin-Spice-Pause_zh_description.txt",
@@ -142,7 +161,11 @@
     "privacy": "private",
     "publish_at": "2026-10-28T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:44:41+00:00"
+    "uploaded_at": "2026-10-27T21:44:41+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-28_pm_Midnight-Desk_en_description.txt",
@@ -154,7 +177,10 @@
     "privacy": "private",
     "publish_at": "2026-10-28T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:44:52+00:00"
+    "uploaded_at": "2026-10-27T21:44:52+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-10-28_pm_Midnight-Desk_zh_description.txt",
@@ -166,7 +192,10 @@
     "privacy": "private",
     "publish_at": "2026-10-28T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-27T21:45:00+00:00"
+    "uploaded_at": "2026-10-27T21:45:00+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-10-29_am_Last-Warm-Days_en_description.txt",
@@ -178,7 +207,11 @@
     "privacy": "private",
     "publish_at": "2026-10-29T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-28T21:58:04+00:00"
+    "uploaded_at": "2026-10-28T21:58:04+00:00",
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-29_am_Last-Warm-Days_zh_description.txt",
@@ -190,7 +223,11 @@
     "privacy": "private",
     "publish_at": "2026-10-29T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-28T21:58:11+00:00"
+    "uploaded_at": "2026-10-28T21:58:11+00:00",
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-29_pm_Ginkgo-Avenue_en_description.txt",
@@ -202,7 +239,11 @@
     "privacy": "private",
     "publish_at": "2026-10-29T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-28T21:58:19+00:00"
+    "uploaded_at": "2026-10-28T21:58:19+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-29_pm_Ginkgo-Avenue_zh_description.txt",
@@ -214,7 +255,11 @@
     "privacy": "private",
     "publish_at": "2026-10-29T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-28T21:58:30+00:00"
+    "uploaded_at": "2026-10-28T21:58:30+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-30_am_Friday-Night-In_en_description.txt",
@@ -226,7 +271,10 @@
     "privacy": "private",
     "publish_at": "2026-10-30T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-29T22:03:39+00:00"
+    "uploaded_at": "2026-10-29T22:03:39+00:00",
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
   },
   {
     "file": "2026-10-30_am_Friday-Night-In_zh_description.txt",
@@ -238,7 +286,10 @@
     "privacy": "private",
     "publish_at": "2026-10-30T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-29T22:03:46+00:00"
+    "uploaded_at": "2026-10-29T22:03:46+00:00",
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂"
+    ]
   },
   {
     "file": "2026-10-30_pm_The-Old-Record-Store_en_description.txt",
@@ -250,7 +301,10 @@
     "privacy": "private",
     "publish_at": "2026-10-30T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-29T22:03:55+00:00"
+    "uploaded_at": "2026-10-29T22:03:55+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-10-30_pm_The-Old-Record-Store_zh_description.txt",
@@ -262,7 +316,10 @@
     "privacy": "private",
     "publish_at": "2026-10-30T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-29T22:04:01+00:00"
+    "uploaded_at": "2026-10-29T22:04:01+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-10-31_am_Hallows-Eve-at-Home_en_description.txt",
@@ -274,7 +331,11 @@
     "privacy": "private",
     "publish_at": "2026-10-31T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:52:35+00:00"
+    "uploaded_at": "2026-10-30T21:52:35+00:00",
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-10-31_am_Hallows-Eve-at-Home_zh_description.txt",
@@ -286,7 +347,11 @@
     "privacy": "private",
     "publish_at": "2026-10-31T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:52:51+00:00"
+    "uploaded_at": "2026-10-30T21:52:51+00:00",
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-10-31_pm_Morning-Balcony_en_description.txt",
@@ -298,7 +363,10 @@
     "privacy": "private",
     "publish_at": "2026-10-31T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:53:04+00:00"
+    "uploaded_at": "2026-10-30T21:53:04+00:00",
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
   },
   {
     "file": "2026-10-31_pm_Morning-Balcony_zh_description.txt",
@@ -310,7 +378,10 @@
     "privacy": "private",
     "publish_at": "2026-10-31T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-30T21:53:23+00:00"
+    "uploaded_at": "2026-10-30T21:53:23+00:00",
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   },
   {
     "file": "2026-11-01_am_Hello-November_en_description.txt",
@@ -322,7 +393,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:41:20+00:00"
+    "uploaded_at": "2026-10-31T20:41:20+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-01_am_Hello-November_zh_description.txt",
@@ -334,7 +409,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:41:32+00:00"
+    "uploaded_at": "2026-10-31T20:41:32+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-01_pm_Mountain-Cabin-Fire_en_description.txt",
@@ -346,7 +425,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:41:56+00:00"
+    "uploaded_at": "2026-10-31T20:41:56+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-01_pm_Mountain-Cabin-Fire_zh_description.txt",
@@ -358,7 +441,11 @@
     "privacy": "private",
     "publish_at": "2026-11-01T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-10-31T20:42:18+00:00"
+    "uploaded_at": "2026-10-31T20:42:18+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-02_am_Grey-Sky-Focus_en_description.txt",
@@ -370,7 +457,11 @@
     "privacy": "private",
     "publish_at": "2026-11-02T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:14+00:00"
+    "uploaded_at": "2026-11-01T21:34:14+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-02_am_Grey-Sky-Focus_zh_description.txt",
@@ -382,7 +473,11 @@
     "privacy": "private",
     "publish_at": "2026-11-02T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:23+00:00"
+    "uploaded_at": "2026-11-01T21:34:23+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-02_pm_City-Lights-Window_en_description.txt",
@@ -394,7 +489,10 @@
     "privacy": "private",
     "publish_at": "2026-11-02T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:37+00:00"
+    "uploaded_at": "2026-11-01T21:34:37+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-02_pm_City-Lights-Window_zh_description.txt",
@@ -406,7 +504,10 @@
     "privacy": "private",
     "publish_at": "2026-11-02T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-01T21:34:49+00:00"
+    "uploaded_at": "2026-11-01T21:34:49+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-03_am_November-Rain-Loft_en_description.txt",
@@ -1707,5 +1808,123 @@
     "thumbnail": "set",
     "uploaded_at": "2026-11-28T23:04:18+00:00",
     "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-11-30_am_Last-Page-of-November_en_description.txt",
+    "video_file": "2026-11-30_am_Last-Page-of-November.mp4",
+    "lang": "en",
+    "video_id": "uUwKxXacJXQ",
+    "url": "https://youtu.be/uUwKxXacJXQ",
+    "title": "minimal focus lofi 🗒 the last page of november | beats to finish the month calmly",
+    "privacy": "private",
+    "publish_at": "2026-11-30T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:29+00:00",
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
+  },
+  {
+    "file": "2026-11-30_am_Last-Page-of-November_zh_description.txt",
+    "video_file": "2026-11-30_am_Last-Page-of-November.mp4",
+    "lang": "zh",
+    "video_id": "wSiQMuuZQbQ",
+    "url": "https://youtu.be/wSiQMuuZQbQ",
+    "title": "十一月的最後一頁 📖 極簡 lofi｜一小時純音樂",
+    "privacy": "private",
+    "publish_at": "2026-11-30T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:37+00:00",
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
+  },
+  {
+    "file": "2026-11-30_pm_Vintage-Coffee-Van_en_description.txt",
+    "video_file": "2026-11-30_pm_Vintage-Coffee-Van.mp4",
+    "lang": "en",
+    "video_id": "XVsn-NuUwyo",
+    "url": "https://youtu.be/XVsn-NuUwyo",
+    "title": "vintage coffee van ☕ road trip chill lofi",
+    "privacy": "private",
+    "publish_at": "2026-11-30T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:46+00:00",
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
+  },
+  {
+    "file": "2026-11-30_pm_Vintage-Coffee-Van_zh_description.txt",
+    "video_file": "2026-11-30_pm_Vintage-Coffee-Van.mp4",
+    "lang": "zh",
+    "video_id": "eV8iXB-ajUo",
+    "url": "https://youtu.be/eV8iXB-ajUo",
+    "title": "復古咖啡車 lofi ☕ 公路旅行歌單｜一小時 chill 純音樂",
+    "privacy": "private",
+    "publish_at": "2026-11-30T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-11-29T23:21:58+00:00",
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
+  },
+  {
+    "file": "2026-12-01_am_Hello-December_en_description.txt",
+    "video_file": "2026-12-01_am_Hello-December.mp4",
+    "lang": "en",
+    "video_id": "wj3yqVuIwXE",
+    "url": "https://youtu.be/wj3yqVuIwXE",
+    "title": "december lofi ❄ hello winter | bright beats for the first day of december",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:56:22+00:00",
+    "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-12-01_am_Hello-December_zh_description.txt",
+    "video_file": "2026-12-01_am_Hello-December.mp4",
+    "lang": "zh",
+    "video_id": "xMVGG2mITAM",
+    "url": "https://youtu.be/xMVGG2mITAM",
+    "title": "你好十二月 ❄️ 冬日早晨 lofi｜新的一個月",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:56:37+00:00",
+    "playlists": "failed: The operation was aborted."
+  },
+  {
+    "file": "2026-12-01_pm_Cat-on-the-Windowsill_en_description.txt",
+    "video_file": "2026-12-01_pm_Cat-on-the-Windowsill.mp4",
+    "lang": "en",
+    "video_id": "G54eO8iwV6I",
+    "url": "https://youtu.be/G54eO8iwV6I",
+    "title": "cat on the windowsill 🐈 lazy afternoon lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-01T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:56:57+00:00",
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
+  },
+  {
+    "file": "2026-12-01_pm_Cat-on-the-Windowsill_zh_description.txt",
+    "video_file": "2026-12-01_pm_Cat-on-the-Windowsill.mp4",
+    "lang": "zh",
+    "video_id": "9r5vbTEmaLM",
+    "url": "https://youtu.be/9r5vbTEmaLM",
+    "title": "窗台上的貓 🐈 慵懶午後 lofi｜一小時療癒純音樂",
+    "privacy": "private",
+    "publish_at": "2026-12-01T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-01T07:57:20+00:00",
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   }
 ]
