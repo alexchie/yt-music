@@ -5,13 +5,16 @@ scenic spot, street, landscape, city landmark, records, hi-fi, reading): only th
 scene's queries are searched, and a result whose file name doesn't name the scene
 (or names a document, artwork, space photo...) is skipped.
 
-Wikimedia Commons is searched first, then Openverse (which often times out from
-GitHub's runners). Only CC0 and public-domain images are used, so the video needs
-no on-screen credit; the source is still written into the YouTube description.
-Neither service needs an API key. Returns None (and the video falls back to the
-images in assets/backgrounds) when nothing suitable is found or both are unreachable.
+Sources, in order: Pexels and Pixabay (free API keys in the PEXELS_API_KEY and
+PIXABAY_API_KEY secrets; skipped without a key), then Wikimedia Commons and Openverse
+(no key, CC0 / public domain only). Pexels and Pixabay photos are free to use without
+on-screen credit under their own licenses; the source is still written into the YouTube
+description. Pixabay only counts when it hands out at least the 1920 px frame width
+(fullHDURL / imageURL need Pixabay's full API access; the standard key gives 1280 px).
+Returns None when nothing suitable is found or every source is unreachable.
 """
 import json
+import os
 import random
 import re
 import urllib.parse
@@ -22,6 +25,8 @@ from PIL import Image
 
 import scenes
 
+PEXELS_API = "https://api.pexels.com/v1/search"
+PIXABAY_API = "https://pixabay.com/api/"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 OPENVERSE_API = "https://api.openverse.org/v1/images/"
 USER_AGENT = "yt-music-daily/1.0 (https://github.com/alexchie/yt-music)"
@@ -35,8 +40,8 @@ DOWNLOAD_WIDTH = 2560
 SMALL_PREVIEW_SOURCES = {"rawpixel", "stocksnap"}
 
 
-def _get(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+def _get(url, timeout=30, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
 
@@ -105,7 +110,62 @@ def search_openverse(query):
     } for r in results if r.get("source") not in SMALL_PREVIEW_SOURCES]
 
 
-SOURCES = [("Commons", search_commons), ("Openverse", search_openverse)]
+def search_pexels(query):
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return []
+    params = urllib.parse.urlencode({"query": query, "orientation": "landscape", "size": "large", "per_page": 40})
+    photos = json.loads(_get(f"{PEXELS_API}?{params}", timeout=20, headers={"Authorization": key}))["photos"]
+    return [{
+        "id": f"pexels:{p['id']}",
+        # Pexels resizes on request; 2560 px wide, like the Commons downloads.
+        "url": f"{p['src']['original']}?auto=compress&cs=tinysrgb&w={DOWNLOAD_WIDTH}",
+        "width": p.get("width"),
+        "height": p.get("height"),
+        "title": p.get("alt") or "",
+        # The page URL ends in a description, e.g. /photo/cafe-terrace-by-the-sea-123/.
+        "file_name": urllib.parse.urlparse(p.get("url", "")).path.replace("/", " "),
+        "creator": p.get("photographer", ""),
+        "license": "Pexels License",
+        "source": "Pexels",
+        "landing_url": p.get("url"),
+    } for p in photos]
+
+
+def search_pixabay(query):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return []
+    params = urllib.parse.urlencode({
+        "key": key, "q": query[:100], "image_type": "photo", "orientation": "horizontal",
+        "min_width": MIN_WIDTH, "safesearch": "true", "per_page": 50,
+    })
+    hits = json.loads(_get(f"{PIXABAY_API}?{params}", timeout=20))["hits"]
+    out = []
+    for h in hits:
+        url = h.get("imageURL") or h.get("fullHDURL")  # only with full API access
+        if not url:
+            continue
+        out.append({
+            "id": f"pixabay:{h['id']}",
+            "url": url,
+            "width": h.get("imageWidth"),
+            "height": h.get("imageHeight"),
+            "title": h.get("tags", ""),
+            "file_name": urllib.parse.urlparse(h.get("pageURL", "")).path.replace("/", " "),
+            "creator": h.get("user", ""),
+            "license": "Pixabay Content License",
+            "source": "Pixabay",
+            "landing_url": h.get("pageURL"),
+        })
+    if hits and not out:
+        print("Pixabay: results found, but this key only gets 1280 px previews (needs full API access)")
+    return out
+
+
+KEYS = {"Pexels": "PEXELS_API_KEY", "Pixabay": "PIXABAY_API_KEY"}
+SOURCES = [("Pexels", search_pexels), ("Pixabay", search_pixabay),
+           ("Commons", search_commons), ("Openverse", search_openverse)]
 
 
 def on_scene(result, scene):
@@ -138,6 +198,9 @@ def fetch(theme, used_ids, out_dir, seed, scene):
     """Download one image of the scene for the theme. Returns (path, info dict) or None."""
     rng = random.Random(seed)
     for name, search in SOURCES:
+        if name in KEYS and not os.environ.get(KEYS[name]):
+            print(f"{name}: no {KEYS[name]} secret, skipped")
+            continue
         failures = 0
         for query in scenes.queries(theme, scene):
             try:
