@@ -74,6 +74,7 @@ jobs:
         if: steps.todo.outputs.left != ''
         run: python scripts/make_video.py
         env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
 

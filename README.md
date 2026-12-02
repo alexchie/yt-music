@@ -121,9 +121,10 @@ ID 記在 `data/playlist_ids.json`；頻道上已經有同名清單的話會直�
 | `cover_seconds` | 開頭封面顯示秒數 |
 
 ## 背景圖
-每支影片依序從 [Pexels](https://www.pexels.com/)、[Pixabay](https://pixabay.com/)、[Wikimedia Commons](https://commons.wikimedia.org/)、[Openverse](https://openverse.org/) 搜尋一張可免費商用的寬幅照片，用過的照片不會再用。
-- Pexels、Pixabay 需要免費 API key，放在 GitHub Secrets 的 `PEXELS_API_KEY`、`PIXABAY_API_KEY`（沒放就跳過）。
-  Pexels：註冊後到 https://www.pexels.com/api/new/ 申請；Pixabay：登入後在 https://pixabay.com/api/docs/ 的「Parameters」看到 key。
+每支影片依序從 [Unsplash](https://unsplash.com/)、[Pexels](https://www.pexels.com/)、[Pixabay](https://pixabay.com/)、[Wikimedia Commons](https://commons.wikimedia.org/)、[Openverse](https://openverse.org/) 搜尋一張可免費商用的寬幅照片，用過的照片不會再用。
+- Unsplash、Pexels、Pixabay 需要免費 API key，放在 GitHub Secrets 的 `UNSPLASH_ACCESS_KEY`、`PEXELS_API_KEY`、`PIXABAY_API_KEY`（沒放就跳過）。
+  Unsplash：註冊後到 https://unsplash.com/oauth/applications/new 建立應用，複製 Access Key；
+  Pexels（2026-12 暫停發新 key）：註冊後到 https://www.pexels.com/api/new/ 申請；Pixabay：登入後在 https://pixabay.com/api/docs/ 的「Parameters」看到 key。
   Pixabay 一般的 key 只給 1280 px 的圖，比影片畫面（1920 px）小，所以只有申請到 Pixabay 完整 API 權限後才會用到。
 - Wikimedia Commons、Openverse 不需要 key，只用 CC0 或公有領域的照片，但風景咖啡廳的照片很少。
 

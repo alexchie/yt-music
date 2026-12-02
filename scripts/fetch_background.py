@@ -5,10 +5,11 @@ scenic spot, street, landscape, city landmark, records, hi-fi, reading): only th
 scene's queries are searched, and a result whose file name doesn't name the scene
 (or names a document, artwork, space photo...) is skipped.
 
-Sources, in order: Pexels and Pixabay (free API keys in the PEXELS_API_KEY and
-PIXABAY_API_KEY secrets; skipped without a key), then Wikimedia Commons and Openverse
-(no key, CC0 / public domain only). Pexels and Pixabay photos are free to use without
-on-screen credit under their own licenses; the source is still written into the YouTube
+Sources, in order: Unsplash, Pexels and Pixabay (free API keys in the
+UNSPLASH_ACCESS_KEY, PEXELS_API_KEY and PIXABAY_API_KEY secrets; each is skipped without
+its key), then Wikimedia Commons and Openverse (no key, CC0 / public domain only).
+Unsplash, Pexels and Pixabay photos are free to use without on-screen credit under their
+own licenses; the source is still written into the YouTube
 description. Pixabay only counts when it hands out at least the 1920 px frame width
 (fullHDURL / imageURL need Pixabay's full API access; the standard key gives 1280 px).
 Returns None when nothing suitable is found or every source is unreachable.
@@ -25,6 +26,7 @@ from PIL import Image
 
 import scenes
 
+UNSPLASH_API = "https://api.unsplash.com/search/photos"
 PEXELS_API = "https://api.pexels.com/v1/search"
 PIXABAY_API = "https://pixabay.com/api/"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -110,6 +112,30 @@ def search_openverse(query):
     } for r in results if r.get("source") not in SMALL_PREVIEW_SOURCES]
 
 
+def _unsplash_headers():
+    return {"Authorization": f"Client-ID {os.environ['UNSPLASH_ACCESS_KEY']}", "Accept-Version": "v1"}
+
+
+def search_unsplash(query):
+    params = urllib.parse.urlencode({"query": query, "orientation": "landscape", "per_page": 30, "content_filter": "high"})
+    results = json.loads(_get(f"{UNSPLASH_API}?{params}", timeout=20, headers=_unsplash_headers()))["results"]
+    return [{
+        "id": f"unsplash:{r['id']}",
+        # Unsplash resizes on request; 2560 px wide, like the other sources.
+        "url": f"{r['urls']['raw']}&w={DOWNLOAD_WIDTH}&q=85&fm=jpg",
+        "width": r.get("width"),
+        "height": r.get("height"),
+        "title": " ".join(t for t in (r.get("alt_description"), r.get("description")) if t),
+        # The slug is a description too, e.g. "a-cafe-with-a-view-of-the-sea-AbC123".
+        "file_name": r.get("slug") or "",
+        "creator": (r.get("user") or {}).get("name", ""),
+        "license": "Unsplash License",
+        "source": "Unsplash",
+        "landing_url": (r.get("links") or {}).get("html"),
+        "download_location": (r.get("links") or {}).get("download_location"),
+    } for r in results]
+
+
 def search_pexels(query):
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
@@ -163,8 +189,8 @@ def search_pixabay(query):
     return out
 
 
-KEYS = {"Pexels": "PEXELS_API_KEY", "Pixabay": "PIXABAY_API_KEY"}
-SOURCES = [("Pexels", search_pexels), ("Pixabay", search_pixabay),
+KEYS = {"Unsplash": "UNSPLASH_ACCESS_KEY", "Pexels": "PEXELS_API_KEY", "Pixabay": "PIXABAY_API_KEY"}
+SOURCES = [("Unsplash", search_unsplash), ("Pexels", search_pexels), ("Pixabay", search_pixabay),
            ("Commons", search_commons), ("Openverse", search_openverse)]
 
 
@@ -231,6 +257,12 @@ def fetch(theme, used_ids, out_dir, seed, scene):
                 if real_width < MIN_DOWNLOADED_WIDTH or real_width / real_height < MIN_RATIO:
                     print(f"Skipped {result['url']}: {real_width}x{real_height}")
                     continue
+                if result.get("download_location"):
+                    # Unsplash's API guidelines ask apps to report each photo they use.
+                    try:
+                        _get(result["download_location"], timeout=20, headers=_unsplash_headers())
+                    except Exception as e:
+                        print(f"Unsplash download report failed: {e}")
                 print(f"Background from {name} ({query!r}): {result.get('title')} - {result['landing_url']}")
                 return path, {
                     "id": result["id"],
