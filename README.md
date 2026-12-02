@@ -1,6 +1,6 @@
 # YT Music 每日自動影片
 
-每天自動做兩支約 1 小時的 lofi 音樂影片（早上 08:00、晚上 20:00 發布），每支都上傳中文版和英文版各一次，
+每天自動做三支約 1 小時的 lofi 音樂影片（08:00、14:00、20:00 發布），每支都上傳中文版和英文版各一次，
 所以 YouTube 每天會多四支影片。每支影片從 Google Drive 音樂庫隨機挑 8–9 首、以隨機順序排列，接點都用淡出淡入銜接，
 背景是當天從網路抓的一張免版權相關照片（照片來源寫在 YouTube 說明裡，不放在畫面上），配上曲名字幕，
 第 0 秒放封面，套用主題庫裡當天的英文主題、標題、說明與標籤，上傳到 Google Drive，
@@ -8,8 +8,8 @@
 
 | 時間（台灣） | 流程 | 檔案 |
 |---|---|---|
-| 01:17 | 製作早晚兩支影片並上傳 Google Drive | `.github/workflows/daily-video.yml` |
-| 影片做好後 | 中英兩版都上傳到 YouTube，排程在 08:00 / 20:00 公開（07:10 再檢查一次） | `.github/workflows/daily-upload.yml` |
+| 01:17（03:47、06:17、09:47、13:47 補跑） | 製作當天三支影片並上傳 Google Drive；已做好的會跳過，GitHub 排程延遲或漏跑時由後面的時間補上 | `.github/workflows/daily-video.yml` |
+| 影片做好後 | 中英兩版都上傳到 YouTube，排程在 08:00 / 14:00 / 20:00 公開（07:10、11:10、16:20、20:10 再檢查一次） | `.github/workflows/daily-upload.yml` |
 | 07:52 | 寄出 YouTube 標題、說明、標籤 | `.github/workflows/daily-email.yml` |
 
 GitHub 排程常會晚幾分鐘到十幾分鐘才啟動，所以信件排在 07:52。
@@ -73,8 +73,8 @@ repo → Settings → Secrets and variables → Actions → New repository secre
 - 加入播放清單需要比上傳更大的權限（`youtube`）。2026-11 以前拿的 refresh token 只有上傳權限：
   影片照常上傳，只是不會進播放清單（Actions 會顯示警告）。重跑一次第 5 步的 `get_youtube_token.py`，
   把新的 `YT_REFRESH_TOKEN` 更新到 GitHub Secrets 即可，`YT_CLIENT_ID` / `YT_CLIENT_SECRET` 不用改。
-- API 每日免費配額可上傳約 6 支，一天 4 支（含縮圖約 6,600 單位）在範圍內。
-- 影片會在 08:00 / 20:00（台灣時間）自動公開；如果上傳時已經過了發布時間，就直接公開。
+- API 每日免費配額 10,000 單位，每次上傳 1,600 單位，一天 3 支 × 2 種語言 = 6 支（含縮圖 9,900 單位）剛好用滿。加入播放清單排在上傳之後，用剩下的額度，所以播放清單可能晚幾天才補齊。額度用完時上傳會停下，剩下的在太平洋時間午夜（台灣 16:00，夏令 15:00）額度重置後由下一次執行補傳。
+- 影片會在 08:00 / 14:00 / 20:00（台灣時間）自動公開；如果上傳時已經過了發布時間，就直接公開。
 
 ### 6. 測試
 repo → Actions → Daily video → Run workflow，成功後 Daily YouTube upload 會自動接著跑，再跑一次 Daily email。
@@ -149,9 +149,9 @@ ID 記在 `data/playlist_ids.json`；頻道上已經有同名清單的話會直�
 
 ## 每天的產出
 `YT Music Output` 裡每支影片會有這些檔案（只保留最近 3 天，更舊的會自動永久刪除）：
-- `日期_am或pm_主題.mp4`：影片
-- `日期_am或pm_主題_zh_cover.jpg` / `_en_cover.jpg`：中文與英文封面（YouTube 縮圖）
-- `日期_am或pm_主題_zh_description.txt` / `_en_description.txt`：標題、說明（含曲目時間軸）、標籤與發布時間
+- `日期_時段_主題.mp4`：影片
+- `日期_時段_主題_zh_cover.jpg` / `_en_cover.jpg`：中文與英文封面（YouTube 縮圖）
+- `日期_時段_主題_zh_description.txt` / `_en_description.txt`：標題、說明（含曲目時間軸）、標籤與發布時間
 
 每天的結果記在 `data/history.json`。這個檔每天自動 commit，
 也讓公開 repo 保持活動，排程不會因 60 天無活動被 GitHub 停用。

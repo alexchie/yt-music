@@ -1,8 +1,15 @@
 name: Daily video
 
 on:
+  # GitHub often starts scheduled runs hours late and sometimes drops them, so the job is
+  # scheduled several times a day. make_video.py skips the videos already made today, so
+  # the later runs only fill in what is missing (or do nothing).
   schedule:
-    - cron: "17 17 * * *" # 01:17 Taiwan time; videos go public at 08:00 and 20:00
+    - cron: "17 17 * * *" # 01:17 Taiwan time; videos go public at 08:00, 14:00 and 20:00
+    - cron: "47 19 * * *" # 03:47
+    - cron: "17 22 * * *" # 06:17
+    - cron: "47 1 * * *" # 09:47
+    - cron: "47 5 * * *" # 13:47
   workflow_dispatch:
 
 permissions:
@@ -18,19 +25,40 @@ jobs:
       DRIVE_LIBRARY_FOLDER: ${{ vars.DRIVE_LIBRARY_FOLDER || 'YT Music Library' }}
       DRIVE_OUTPUT_FOLDER: ${{ vars.DRIVE_OUTPUT_FOLDER || 'YT Music Output' }}
     steps:
+      # The newest main, not the commit the run was queued on, so a run that waited for an
+      # earlier one sees the history it just pushed.
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Stop early (no install, no library download) when every video of today already exists.
+      - name: Check what is left for today
+        id: todo
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime, json, zoneinfo
+          cfg = json.load(open("config.json", encoding="utf-8"))
+          today = datetime.datetime.now(zoneinfo.ZoneInfo(cfg["timezone"])).date().isoformat()
+          made = {h["video"] for h in json.load(open("data/history.json", encoding="utf-8")) if h.get("date") == today}
+          left = [v["id"] for v in cfg["videos"] if v["id"] not in made]
+          print(f"left={' '.join(left)}")
+          PY
+          cat "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
+        if: steps.todo.outputs.left != ''
         with:
           python-version: "3.12"
 
       - name: Install tools
+        if: steps.todo.outputs.left != ''
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-cjk rclone
           pip install -r requirements.txt
 
       - name: Configure rclone
+        if: steps.todo.outputs.left != ''
         env:
           RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
         run: |
@@ -38,23 +66,32 @@ jobs:
           printf '%s\n' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
 
       - name: Download music library
+        if: steps.todo.outputs.left != ''
         run: rclone copy "gdrive:$DRIVE_LIBRARY_FOLDER" music --transfers 8
 
       - name: Make video
+        id: make
+        if: steps.todo.outputs.left != ''
         run: python scripts/make_video.py
 
+      # Also after a failure part-way, so the videos that did finish are kept and recorded.
       - name: Upload to Google Drive
+        if: always() && steps.make.conclusion != 'skipped'
         run: rclone copy output "gdrive:$DRIVE_OUTPUT_FOLDER" --exclude "work/**"
 
       # Keep the last 3 days (today + 2); 60h catches the file made 3 days ago even if
       # today's run starts a little early. Skip the trash so the space is freed right away.
       - name: Delete outputs older than 3 days
+        if: steps.todo.outputs.left != ''
         run: rclone delete "gdrive:$DRIVE_OUTPUT_FOLDER" --min-age 60h --drive-use-trash=false
 
       - name: Save history
+        if: always() && steps.make.conclusion != 'skipped'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/history.json
+          git diff --cached --quiet && exit 0
           git commit -m "Daily video $(TZ=Asia/Taipei date +%F)"
+          git pull --rebase
           git push

@@ -1,11 +1,15 @@
 """Build today's long music videos (one per entry in config.json "videos").
 
+Videos already in data/history.json for today are skipped, so the workflow can run
+several times a day (GitHub often starts scheduled runs hours late or drops them)
+and only makes the ones still missing.
+
 For each video: pick 15 random tracks (track_count_min/max in config.json) in random order -> crossfade them into one
 audio file -> fetch a background photo -> draw a cover per language and one
 "now playing" frame per track -> encode the video -> write a description file per
 language (uploaded as separate YouTube videos) and record it in data/history.json.
-The morning video uses today's theme from data/themes.json; the evening one takes
-the next unused theme from data/themes_pool.json.
+The first video uses today's theme from data/themes.json; the others take
+the next unused themes from data/themes_pool.json.
 
 Usage: python scripts/make_video.py
 """
@@ -251,7 +255,7 @@ def slug(text):
 
 
 def pick_theme(video_cfg, today, dated, pool, used_titles):
-    """Morning video: today's dated theme. Evening video: the next unused pool theme."""
+    """First video: today's dated theme. The others: the next unused pool theme."""
     if not video_cfg.get("from_pool"):
         meta = themes.for_date(dated, today)
         if meta and meta["cover_title"] not in used_titles:
@@ -263,7 +267,7 @@ def pick_theme(video_cfg, today, dated, pool, used_titles):
     return themes.fallback(today, evening=video_cfg.get("from_pool", False)), False
 
 
-def make_one(cfg, today, video_cfg, tracks, theme, scheduled, history, used_bg_ids, out_dir):
+def make_one(cfg, today, slot, video_cfg, tracks, theme, scheduled, history, used_bg_ids, out_dir):
     """Encode one video and write a cover and description per language. Returns the history entry."""
     work = out_dir / "work" / video_cfg["id"]
     work.mkdir(parents=True, exist_ok=True)
@@ -285,7 +289,10 @@ def make_one(cfg, today, video_cfg, tracks, theme, scheduled, history, used_bg_i
     # are only a fallback when nothing suitable is found.
     # The photo must show one of the allowed cover scenes (see scenes.py); the bundled
     # record-player-and-speakers images are themselves on-scene.
-    scene = scenes.scene_for(theme, today.toordinal() * 2 + (1 if video_cfg.get("from_pool") else 0))
+    # `slot` is the video's position in config.json "videos", so each video of the day gets
+    # its own scene and photo search.
+    slots = len(cfg["videos"])
+    scene = scenes.scene_for(theme, today.toordinal() * slots + slot)
     print(f"Cover scene: {scene} ({scenes.SCENES[scene]['zh']})")
     fetched = fetch_background.fetch(theme, used_bg_ids, work, today.toordinal() * 10 + len(used_bg_ids), scene)
     if fetched:
@@ -302,9 +309,8 @@ def make_one(cfg, today, video_cfg, tracks, theme, scheduled, history, used_bg_i
     base = f"{today:%Y-%m-%d}_{video_cfg['id']}_{slug(theme['cover_title'])}"
     bg = load_background(cfg, background)
     # Chinese cover A/B test: keywords vs a full sentence, alternating by day and slot.
-    slot = 1 if video_cfg.get("from_pool") else 0
     zh_variant = scenes.zh_cover_variant(today, slot)
-    zh_sentence = scenes.cover_sentence_zh(theme, scene, today.toordinal() * 2 + slot) if zh_variant == "sentence" else None
+    zh_sentence = scenes.cover_sentence_zh(theme, scene, today.toordinal() * slots + slot) if zh_variant == "sentence" else None
     print(f"Chinese cover: {zh_variant}{' - ' + zh_sentence if zh_sentence else ''}")
     covers = {}
     for lang in cfg["languages"]:
@@ -422,9 +428,13 @@ def main():
     used_titles = {h["cover_title"] for h in history}
     used_bg_ids = {h["background_source"]["id"] for h in history if h.get("background_source")}
 
-    for video_cfg in cfg["videos"]:
+    made_today = {h["video"] for h in history if h.get("date") == today.isoformat()}
+    for slot, video_cfg in enumerate(cfg["videos"]):
+        if video_cfg["id"] in made_today:
+            print(f"[{video_cfg['id']}] already made today, skipping")
+            continue
         theme, scheduled = pick_theme(video_cfg, today, dated, pool, used_titles)
-        entry = make_one(cfg, today, video_cfg, tracks, theme, scheduled, history, used_bg_ids, out_dir)
+        entry = make_one(cfg, today, slot, video_cfg, tracks, theme, scheduled, history, used_bg_ids, out_dir)
         used_titles.add(theme["cover_title"])
         entry["library_size"] = len(files)
         entry["themes_remaining"] = themes.remaining(dated, today)
