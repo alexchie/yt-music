@@ -116,7 +116,7 @@ ID 記在 `data/playlist_ids.json`；頻道上已經有同名清單的話會直�
 
 | 欄位 | 說明 |
 |---|---|
-| `track_count_min` / `track_count_max` | 每支影片的歌曲數（每天在這個範圍內隨機） |
+| `track_count_min` / `track_count_max` | 每支影片的歌曲數（每天在這個範圍內隨機；兩者相同就是固定首數，目前 15 首） |
 | `crossfade_seconds` | 歌曲間淡入淡出秒數 |
 | `cover_seconds` | 開頭封面顯示秒數 |
 
