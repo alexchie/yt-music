@@ -42,7 +42,7 @@ def small(url):
 
 
 thumbs = []
-for i, r in enumerate(passed[:40]):
+for i, r in enumerate(passed[:60]):
     try:
         im = Image.open(io.BytesIO(fb._get(small(r["url"]), timeout=60))).convert("RGB")
         im.thumbnail((480, 270))

@@ -116,9 +116,17 @@ def _unsplash_headers():
     return {"Authorization": f"Client-ID {os.environ['UNSPLASH_ACCESS_KEY']}", "Accept-Version": "v1"}
 
 
-def search_unsplash(query):
-    params = urllib.parse.urlencode({"query": query, "orientation": "landscape", "per_page": 30, "content_filter": "high"})
-    results = json.loads(_get(f"{UNSPLASH_API}?{params}", timeout=20, headers=_unsplash_headers()))["results"]
+def search_unsplash(query, pages=3):
+    """Up to 3 pages of 30, so used photos don't run the query dry. A new Unsplash app is in
+    "demo" mode (50 requests an hour), enough for a few videos a day."""
+    results = []
+    for page in range(1, pages + 1):
+        params = urllib.parse.urlencode({"query": query, "orientation": "landscape", "per_page": 30,
+                                         "content_filter": "high", "page": page})
+        data = json.loads(_get(f"{UNSPLASH_API}?{params}", timeout=20, headers=_unsplash_headers()))
+        results += data["results"]
+        if page >= data.get("total_pages", 0):
+            break
     return [{
         "id": f"unsplash:{r['id']}",
         # Unsplash resizes on request; 2560 px wide, like the other sources.

@@ -92,7 +92,10 @@ BLOCKED = [
     "document", "catalog", "scan", "scanned", "satellite", "nasa", "noaa", "rocket", "launch", "air force",
     "army", "navy", "military", "dpla", "met", "tomb", "cemetery", "grave", "accident", "rockslide",
     "crash", "protest", "screenshot", "tv series", "film", "dwarfs", "portrait", "x-ray", "microscope",
-    "patent", "blueprint", "orbiter", "ceremony", "ribbon", "for lease", "for sale", "spacecraft", "astronaut",
+    "patent", "blueprint", "orbiter", "ceremony", "ribbon", "for lease", "for sale",
+    # Covers are about the place: no close-ups of food or signs, no portraits of strangers.
+    "cake", "burger", "sandwich", "plate", "dessert", "tiramisu", "sign", "neon", "lamp", "close up", "close-up",
+    "woman", "man", "girl", "boy", "smiling", "posing", "selfie", "couple", "spacecraft", "astronaut",
 ]
 
 # Weather / time words that are added in front of a scene's queries when the theme has them.
