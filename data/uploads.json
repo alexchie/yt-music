@@ -1926,5 +1926,121 @@
     "playlists": [
       "居家放鬆 lofi 🛋｜在家放空的慢時光"
     ]
+  },
+  {
+    "file": "2026-12-02_am_Dark-by-Five_en_description.txt",
+    "video_file": "2026-12-02_am_Dark-by-Five.mp4",
+    "lang": "en",
+    "video_id": "WMmZw26HouY",
+    "url": "https://youtu.be/WMmZw26HouY",
+    "title": "moody winter lofi 🕯 dark by five, lamps on early | for long december evenings",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-02T15:09:29+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-02_am_Dark-by-Five_ja_description.txt",
+    "video_file": "2026-12-02_am_Dark-by-Five.mp4",
+    "lang": "ja",
+    "video_id": "r6z4D03jFi8",
+    "url": "https://youtu.be/r6z4D03jFi8",
+    "title": "冬の夜のlofi 🕯 五時にはもう暗い、早めにランプを灯して｜作業用・勉強用BGM",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-02T15:09:36+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-02_mid_Hot-Spring-Town_en_description.txt",
+    "video_file": "2026-12-02_mid_Hot-Spring-Town.mp4",
+    "lang": "en",
+    "video_id": "ZLP-tvKdgjQ",
+    "url": "https://youtu.be/ZLP-tvKdgjQ",
+    "title": "hot spring town ♨️ cozy winter travel lofi",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-02T15:09:44+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-02_mid_Hot-Spring-Town_ja_description.txt",
+    "video_file": "2026-12-02_mid_Hot-Spring-Town.mp4",
+    "lang": "ja",
+    "video_id": "Em8dKpaIJVA",
+    "url": "https://youtu.be/Em8dKpaIJVA",
+    "title": "温泉街 ♨️ 冬の旅に聴きたいcozyなlofi",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-02T15:09:51+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "おうち時間 lofi 🛋 のんびり過ごすリラックスBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-02_pm_Monday-Studio_en_description.txt",
+    "video_file": "2026-12-02_pm_Monday-Studio.mp4",
+    "lang": "en",
+    "video_id": "HxuCvM71lfY",
+    "url": "https://youtu.be/HxuCvM71lfY",
+    "title": "monday studio 💻 focus lofi for productive work",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-02T15:09:58+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
+  },
+  {
+    "file": "2026-12-02_pm_Monday-Studio_ja_description.txt",
+    "video_file": "2026-12-02_pm_Monday-Studio.mp4",
+    "lang": "ja",
+    "video_id": "oLAsrC1NaGk",
+    "url": "https://youtu.be/oLAsrC1NaGk",
+    "title": "月曜日の作業部屋 💻 はかどる集中lofi",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-02T15:10:05+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM"
+    ]
   }
 ]
