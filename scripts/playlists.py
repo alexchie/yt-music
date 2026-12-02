@@ -11,6 +11,7 @@ older upload-only token the calls fail with 403 and the upload goes on without p
 """
 import json
 import re
+import time
 from pathlib import Path
 
 from googleapiclient.errors import HttpError
@@ -19,6 +20,9 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 CONFIG = DATA / "playlists.json"
 IDS = DATA / "playlist_ids.json"
 LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en", "ja": "ja"}
+# YouTube answers 409 "The operation was aborted" for a while after a playlist is created
+# (and sometimes for a video that was just uploaded); waiting and trying again fixes it.
+RETRY_WAITS = [10, 30, 60]
 
 
 class NeedsReauth(Exception):
@@ -110,22 +114,31 @@ class Playlists:
         self._save()
         return playlist_id
 
-    def add(self, video_id, keys, lang):
-        """Add the video to each playlist (newest first). Returns the playlist titles it went into."""
-        added = []
+    def _insert_item(self, body):
+        for wait in RETRY_WAITS + [None]:
+            try:
+                return self._call(self.youtube.playlistItems().insert(part="snippet", body=body))
+            except HttpError as e:
+                if e.resp.status == 400 and "position" in str(e).lower() and "position" in body["snippet"]:
+                    # Playlists sorted by something other than "manual" refuse a position.
+                    del body["snippet"]["position"]
+                    continue
+                if e.resp.status != 409 or wait is None:
+                    raise
+                print(f"  Playlist busy ({e.reason}), retrying in {wait}s")
+                time.sleep(wait)
+
+    def add(self, video_id, keys, lang, done):
+        """Add the video to each playlist in keys that is not in done yet (newest first).
+
+        Each key is appended to done as soon as it succeeds, so after a failure a later run
+        only adds the rest and never puts the video into the same playlist twice.
+        """
         for key in keys:
-            if key not in self.by_key:
+            if key not in self.by_key or key in done:
                 continue
             body = {"snippet": {"playlistId": self.playlist_id(key, lang), "position": 0,
                                 "resourceId": {"kind": "youtube#video", "videoId": video_id}}}
-            try:
-                self._call(self.youtube.playlistItems().insert(part="snippet", body=body))
-            except HttpError as e:
-                if e.resp.status == 400 and "position" in str(e).lower():
-                    # Playlists sorted by something other than "manual" refuse a position.
-                    del body["snippet"]["position"]
-                    self._call(self.youtube.playlistItems().insert(part="snippet", body=body))
-                else:
-                    raise
-            added.append((self.by_key[key].get(lang) or self.by_key[key]["en"])["title"])
-        return added
+            self._insert_item(body)
+            done.append(key)
+        return [(self.by_key[k].get(lang) or self.by_key[k]["en"])["title"] for k in done if k in self.by_key]

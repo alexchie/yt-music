@@ -141,8 +141,9 @@ def add_to_playlists(lists, entry, meta, history):
     if lists.disabled:
         return
     keys = playlist_keys(entry.get("video_file") or entry["file"], meta, history, lists.config)
+    done = entry.setdefault("playlist_keys", [])
     try:
-        entry["playlists"] = lists.add(entry["video_id"], keys, entry.get("lang") or "en")
+        entry["playlists"] = lists.add(entry["video_id"], keys, entry.get("lang") or "en", done)
         print(f"  Playlists: {', '.join(entry['playlists'])}")
     except playlists_mod.NeedsReauth:
         # Uploads keep working; these videos are added by a later run once the token is renewed.
@@ -165,7 +166,7 @@ def backfill_playlists(lists, uploads, history):
     """Add older uploads that are in no playlist yet, a few per run."""
     if lists.disabled:
         return
-    # Newest first, so today's uploads join their playlists before the old backlog.
+    # Newest first, so today's uploads (or any whose playlists just failed) go in before the old backlog.
     todo = [u for u in reversed(uploads) if not isinstance(u.get("playlists"), list)][:BACKFILL_PER_RUN]
     if todo:
         print(f"Adding {len(todo)} older uploads to playlists")
