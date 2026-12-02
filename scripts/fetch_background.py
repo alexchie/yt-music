@@ -1,9 +1,9 @@
 """Find one copyright-free photo for today's theme and download it.
 
-The photo must show one of the allowed cover scenes in scripts/scenes.py (café,
-scenic spot, street, landscape, city landmark, records, hi-fi, reading): only that
-scene's queries are searched, and a result whose file name doesn't name the scene
-(or names a document, artwork, space photo...) is skipped.
+The photo must show one of the allowed cover scenes in scripts/scenes.py (now: café
+interior, cozy home, cool dark landscape): only that scene's queries are searched, a
+result whose description doesn't name the scene (or names a document, portrait, food
+close-up...) is skipped, and landscapes must also look dark and cool once downloaded.
 
 Sources, in order: Unsplash, Pexels and Pixabay (free API keys in the
 UNSPLASH_ACCESS_KEY, PEXELS_API_KEY and PIXABAY_API_KEY secrets; each is skipped without
@@ -264,6 +264,9 @@ def fetch(theme, used_ids, out_dir, seed, scene):
                     real_width, real_height = 0, 1
                 if real_width < MIN_DOWNLOADED_WIDTH or real_width / real_height < MIN_RATIO:
                     print(f"Skipped {result['url']}: {real_width}x{real_height}")
+                    continue
+                if not scenes.tone_ok(path, scene):
+                    print(f"Skipped {result['url']}: not dark / cool enough for {scene}")
                     continue
                 if result.get("download_location"):
                     # Unsplash's API guidelines ask apps to report each photo they use.

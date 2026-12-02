@@ -317,7 +317,7 @@ def make_one(cfg, today, slot, video_cfg, tracks, theme, scheduled, history, use
     # `slot` is the video's position in config.json "videos", so each video of the day gets
     # its own scene and photo search.
     slots = len(cfg["videos"])
-    scene = scenes.scene_for(theme, today.toordinal() * slots + slot)
+    scene = scenes.scene_for(theme, today.toordinal() + slot)  # rotates by day and slot
     print(f"Cover scene: {scene} ({scenes.SCENES[scene]['zh']})")
     fetched = fetch_background.fetch(theme, used_bg_ids, work, today.toordinal() * 10 + len(used_bg_ids), scene)
     if fetched:
