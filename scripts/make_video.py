@@ -1,15 +1,15 @@
-"""Build today's ~1 hour music videos (one per entry in config.json "videos").
+"""Build today's long music videos (one per entry in config.json "videos").
 
 Videos already in data/history.json for today are skipped, so the workflow can run
 several times a day (GitHub often starts scheduled runs hours late or drops them)
 and only makes the ones still missing.
 
-For each video: pick 8-9 random tracks in random order -> crossfade them into one
+For each video: pick 15 random tracks (track_count_min/max in config.json) in random order -> crossfade them into one
 audio file -> fetch a background photo -> draw a cover per language and one
 "now playing" frame per track -> encode the video -> write a description file per
 language (uploaded as separate YouTube videos) and record it in data/history.json.
-The morning video uses today's theme from data/themes.json; the evening one takes
-the next unused theme from data/themes_pool.json.
+The first video uses today's theme from data/themes.json; the others take
+the next unused themes from data/themes_pool.json.
 
 Usage: python scripts/make_video.py
 """
