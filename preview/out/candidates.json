@@ -1,0 +1,373 @@
+{
+ "passed": [
+  {
+   "id": "commons:61674640",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cafe_with_view_on_a_cathedral_%28Unsplash%29.jpg/3840px-Cafe_with_view_on_a_cathedral_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 5184,
+   "height": 3456,
+   "title": "Cafe with view on a cathedral (Unsplash)",
+   "file_name": "Cafe with view on a cathedral (Unsplash).jpg",
+   "creator": "Christian Battaglia cdbattags",
+   "license": "CC0 1.0",
+   "source": "Wikimedia Commons",
+   "landing_url": "https://commons.wikimedia.org/wiki/File:Cafe_with_view_on_a_cathedral_(Unsplash).jpg",
+   "query": "cafe with a view"
+  },
+  {
+   "id": "commons:191375628",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Seaside_Cafe_Ribbon_Cutting_Ceremony_%289664330%29.jpg/3840px-Seaside_Cafe_Ribbon_Cutting_Ceremony_%289664330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 4806,
+   "height": 3204,
+   "title": "Seaside Cafe Ribbon Cutting Ceremony (9664330)",
+   "file_name": "Seaside Cafe Ribbon Cutting Ceremony (9664330).jpg",
+   "creator": "U.S. Navy photo by Petty Officer 2nd Class Quinton Lee",
+   "license": "Public Domain",
+   "source": "Wikimedia Commons",
+   "landing_url": "https://commons.wikimedia.org/wiki/File:Seaside_Cafe_Ribbon_Cutting_Ceremony_(9664330).jpg",
+   "query": "seaside cafe"
+  },
+  {
+   "id": "commons:191375643",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Seaside_Cafe_Ribbon_Cutting_Ceremony_%289664331%29.jpg/3840px-Seaside_Cafe_Ribbon_Cutting_Ceremony_%289664331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 4819,
+   "height": 3213,
+   "title": "Seaside Cafe Ribbon Cutting Ceremony (9664331)",
+   "file_name": "Seaside Cafe Ribbon Cutting Ceremony (9664331).jpg",
+   "creator": "U.S. Navy photo by Petty Officer 2nd Class Quinton Lee",
+   "license": "Public Domain",
+   "source": "Wikimedia Commons",
+   "landing_url": "https://commons.wikimedia.org/wiki/File:Seaside_Cafe_Ribbon_Cutting_Ceremony_(9664331).jpg",
+   "query": "seaside cafe"
+  },
+  {
+   "id": "commons:80621866",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Boat_Harbour_Beach_SLSC_cafe_20190722-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 3138,
+   "height": 1729,
+   "title": "Boat Harbour Beach SLSC cafe 20190722-001",
+   "file_name": "Boat Harbour Beach SLSC cafe 20190722-001.jpg",
+   "creator": "Gary Houston",
+   "license": "CC0 1.0",
+   "source": "Wikimedia Commons",
+   "landing_url": "https://commons.wikimedia.org/wiki/File:Boat_Harbour_Beach_SLSC_cafe_20190722-001.jpg",
+   "query": "beach cafe"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "commons:166084521",
+   "title": "A photograph of Cafe Local, a cafe serving Chatham Railway Station",
+   "file_name": "A photograph of Cafe Local, a cafe serving Chatham Railway Station.jpg",
+   "width": 3165,
+   "height": 1687
+  },
+  {
+   "id": "commons:87315734",
+   "title": "General view of the stage cafe Pittoresk. 1918",
+   "file_name": "General view of the stage cafe Pittoresk. 1918.jpg",
+   "width": 1445,
+   "height": 976
+  },
+  {
+   "id": "commons:155869560",
+   "title": "Hard Rock Cafe Moscow en 2013",
+   "file_name": "Hard Rock Cafe Moscow en 2013.jpg",
+   "width": 3182,
+   "height": 2848
+  },
+  {
+   "id": "commons:144977872",
+   "title": "Lily's Cafe, Brighton 2024-02-03",
+   "file_name": "Lily's Cafe, Brighton 2024-02-03.jpg",
+   "width": 3024,
+   "height": 4032
+  },
+  {
+   "id": "commons:135665338",
+   "title": "The Bystander cafe window view towards bus station 2023-08-07",
+   "file_name": "The Bystander cafe window view towards bus station 2023-08-07.jpg",
+   "width": 3024,
+   "height": 4032
+  },
+  {
+   "id": "commons:61582815",
+   "title": "View from the cafe car",
+   "file_name": "View from the cafe car.jpg",
+   "width": 3264,
+   "height": 2448
+  },
+  {
+   "id": "commons:195289346",
+   "title": "Chairs under an umbrella at a seaside cafe",
+   "file_name": "Chairs under an umbrella at a seaside cafe.jpg",
+   "width": 3780,
+   "height": 5686
+  },
+  {
+   "id": "commons:33823099",
+   "title": "Peytier - Seaside cafe at Patras",
+   "file_name": "Peytier - Seaside cafe at Patras.jpg",
+   "width": 721,
+   "height": 532
+  },
+  {
+   "id": "commons:158868146",
+   "title": "Seaside Cafe",
+   "file_name": "Seaside Cafe.jpg",
+   "width": 430,
+   "height": 700
+  },
+  {
+   "id": "commons:202118170",
+   "title": "Baked goods for sale at Sea Lane Cafe 2026-10-19",
+   "file_name": "Baked goods for sale at Sea Lane Cafe 2026-10-19.jpg",
+   "width": 8160,
+   "height": 6144
+  },
+  {
+   "id": "commons:202118171",
+   "title": "Cakes displayed for sale at Sea Lane Cafe 2026-10-19",
+   "file_name": "Cakes displayed for sale at Sea Lane Cafe 2026-10-19.jpg",
+   "width": 8160,
+   "height": 6144
+  },
+  {
+   "id": "commons:202117895",
+   "title": "Sea Lane Cafe, Goring-by-Sea 2026-10-19",
+   "file_name": "Sea Lane Cafe, Goring-by-Sea 2026-10-19.jpg",
+   "width": 8160,
+   "height": 6144
+  },
+  {
+   "id": "commons:172249908",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road flyover n Mountain Cafe August 2025 N13P 20",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road flyover n Mountain Cafe August 2025 N13P 20.jpg",
+   "width": 4080,
+   "height": 3060
+  },
+  {
+   "id": "commons:174192372",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road flyover n Mountain Cafe n red taxi August 2025 N13P",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road flyover n Mountain Cafe n red taxi August 2025 N13P.jpg",
+   "width": 3060,
+   "height": 4080
+  },
+  {
+   "id": "commons:172250792",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe August 2025 N13P 01",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe August 2025 N13P 01.jpg",
+   "width": 4080,
+   "height": 3060
+  },
+  {
+   "id": "commons:172250794",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe August 2025 N13P 02",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe August 2025 N13P 02.jpg",
+   "width": 2464,
+   "height": 3280
+  },
+  {
+   "id": "commons:172250793",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe August 2025 N13P 03",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe August 2025 N13P 03.jpg",
+   "width": 2464,
+   "height": 3280
+  },
+  {
+   "id": "commons:172250807",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe bakery August 2025 N13P 01",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe bakery August 2025 N13P 01.jpg",
+   "width": 3060,
+   "height": 4080
+  },
+  {
+   "id": "commons:172250810",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe bakery August 2025 N13P 02",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe bakery August 2025 N13P 02.jpg",
+   "width": 4080,
+   "height": 3060
+  },
+  {
+   "id": "commons:172250809",
+   "title": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe bakery August 2025 N13P 03",
+   "file_name": "HK STT 石塘咀 Shek Tong Tsui 南里 South Lane 山道 Hill Road shop 山道冰室 Mountain Road Cafe bakery August 2025 N13P 03.jpg",
+   "width": 4080,
+   "height": 3060
+  },
+  {
+   "id": "commons:192696778",
+   "title": "Next Level Board Game Cafe in Mountain View, CA",
+   "file_name": "Next Level Board Game Cafe in Mountain View, CA.png",
+   "width": 1228,
+   "height": 612
+  },
+  {
+   "id": "commons:137879056",
+   "title": "Vale do Cafe, RJ 04",
+   "file_name": "Vale do Cafe, RJ 04.jpg",
+   "width": 8256,
+   "height": 4714
+  },
+  {
+   "id": "commons:49173954",
+   "title": "Badacsony, a Kisfaludy-ház terasza (1940) Fortepan 7124",
+   "file_name": "Badacsony, a Kisfaludy-ház terasza (1940) Fortepan 7124.jpg",
+   "width": 2446,
+   "height": 1704
+  },
+  {
+   "id": "commons:145261003",
+   "title": "Les Pléiades, Terrasse Restaurant Les Pléiades, Teilaussenansicht",
+   "file_name": "CH-NB Photoglob-Wehrli EAD-WEHR-24965-B.tif",
+   "width": 7413,
+   "height": 5597
+  },
+  {
+   "id": "commons:145261234",
+   "title": "Les Pléiades, Terrasses Restaurant Les Pléiades, Teilaussenansicht",
+   "file_name": "CH-NB Photoglob-Wehrli EAD-WEHR-24967-B.tif",
+   "width": 7413,
+   "height": 5597
+  },
+  {
+   "id": "commons:66951072",
+   "title": "The Wilson & Co. Terrace And Roof Garden Restaurants And Soda Fountains, Overlooking The Midway... (NBY 416106)",
+   "file_name": "The Wilson & Co. Terrace And Roof Garden Restaurants And Soda Fountains, Overlooking The Midway... (NBY 416106).jpg",
+   "width": 822,
+   "height": 524
+  },
+  {
+   "id": "commons:102488578",
+   "title": "Light-Cafe-Riverside-Garden-1",
+   "file_name": "Light-Cafe-Riverside-Garden-1.jpg",
+   "width": 4032,
+   "height": 3024
+  },
+  {
+   "id": "commons:75879861",
+   "title": "Flagstaff Uptown Billiards cafe lights window shot",
+   "file_name": "Flagstaff Uptown Billiards cafe lights window shot.jpg",
+   "width": 4671,
+   "height": 3104
+  },
+  {
+   "id": "commons:135665289",
+   "title": "The Bystander cafe window view towards Brighton train station 2023-08-07",
+   "file_name": "The Bystander cafe window view towards Brighton train station 2023-08-07.jpg",
+   "width": 4032,
+   "height": 3024
+  },
+  {
+   "id": "commons:195166007",
+   "title": "The window in Taith, Lewes 2026-07-03",
+   "file_name": "The window in Taith, Lewes 2026-07-03.jpg",
+   "width": 8160,
+   "height": 6144
+  },
+  {
+   "id": "commons:192843219",
+   "title": "Upstairs window in Coast Cafe, Worthing 2026-05-25",
+   "file_name": "Upstairs window in Coast Cafe, Worthing 2026-05-25.jpg",
+   "width": 8160,
+   "height": 6144
+  },
+  {
+   "id": "commons:88837431",
+   "title": "Window through a window in Röe gård café 1",
+   "file_name": "Window through a window in Röe gård café 1.jpg",
+   "width": 3224,
+   "height": 4925
+  },
+  {
+   "id": "commons:88837432",
+   "title": "Window through a window in Röe gård café 2",
+   "file_name": "Window through a window in Röe gård café 2.jpg",
+   "width": 3241,
+   "height": 4892
+  },
+  {
+   "id": "commons:143657581",
+   "title": "Banoffee cake - Jolliffes Coffee Shop 2024-01-07",
+   "file_name": "Banoffee cake - Jolliffes Coffee Shop 2024-01-07.jpg",
+   "width": 4032,
+   "height": 3024
+  },
+  {
+   "id": "commons:146075784",
+   "title": "Coffee shop, Kenwyn Street, Truro, Cornwall - February 2024",
+   "file_name": "Coffee shop, Kenwyn Street, Truro, Cornwall - February 2024.jpg",
+   "width": 4032,
+   "height": 3024
+  },
+  {
+   "id": "commons:192151052",
+   "title": "French Coffee Shop, Dieppe 2026-05-11",
+   "file_name": "French Coffee Shop, Dieppe 2026-05-11.jpg",
+   "width": 7944,
+   "height": 6041
+  },
+  {
+   "id": "commons:143656864",
+   "title": "Jolliffes Coffee Shop 2024-01-07",
+   "file_name": "Jolliffes Coffee Shop 2024-01-07.jpg",
+   "width": 3949,
+   "height": 2962
+  },
+  {
+   "id": "commons:143657579",
+   "title": "Lemon cannoli - Jolliffes Coffee Shop 2024-01-07",
+   "file_name": "Lemon cannoli - Jolliffes Coffee Shop 2024-01-07.jpg",
+   "width": 4032,
+   "height": 3024
+  },
+  {
+   "id": "commons:143657582",
+   "title": "London fog latte - Jolliffes Coffee Shop 2024-01-07",
+   "file_name": "London fog latte - Jolliffes Coffee Shop 2024-01-07.jpg",
+   "width": 4032,
+   "height": 3024
+  },
+  {
+   "id": "commons:143657580",
+   "title": "Mocha cake - Jolliffes Coffee Shop 2024-01-07",
+   "file_name": "Mocha cake - Jolliffes Coffee Shop 2024-01-07.jpg",
+   "width": 4032,
+   "height": 3024
+  },
+  {
+   "id": "commons:137352170",
+   "title": "Beach Hut Cafe, Brighton 2023-09-10",
+   "file_name": "Beach Hut Cafe, Brighton 2023-09-10.jpg",
+   "width": 3024,
+   "height": 4032
+  },
+  {
+   "id": "commons:128408257",
+   "title": "Beach cafe at Standvoordt - Max Beckmann, 1934",
+   "file_name": "Beach cafe at Standvoordt - Max Beckmann, 1934.jpg",
+   "width": 2379,
+   "height": 1815
+  },
+  {
+   "id": "commons:168793710",
+   "title": "Shelly Beach cafe for lease",
+   "file_name": "Shelly Beach cafe for lease.jpg",
+   "width": 3373,
+   "height": 2530
+  },
+  {
+   "id": "commons:168793711",
+   "title": "Shelly Beach cafe for lease2",
+   "file_name": "Shelly Beach cafe for lease2.jpg",
+   "width": 3681,
+   "height": 2761
+  },
+  {
+   "id": "commons:80621869",
+   "title": "Boat Harbour Beach SLSC cafe 20190722-002",
+   "file_name": "Boat Harbour Beach SLSC cafe 20190722-002.jpg",
+   "width": 4008,
+   "height": 3008
+  }
+ ]
+}
