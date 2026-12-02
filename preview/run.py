@@ -9,9 +9,14 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import fetch_background as fb, scenes, themes, make_video as mv
 
 OUT = ROOT / "preview" / "out"
+import shutil
+shutil.rmtree(OUT, ignore_errors=True)
 OUT.mkdir(parents=True, exist_ok=True)
 seen, passed, rejected = set(), [], []
 for name, search in fb.SOURCES:
+    if name in fb.KEYS and not __import__("os").environ.get(fb.KEYS[name]):
+        print(name, "no key, skipped")
+        continue
     for q in scenes.SCENES["cafe_view"]["queries"]:
         try:
             found = search(q)
