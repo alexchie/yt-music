@@ -7,8 +7,8 @@ description and tags, the matching cover as thumbnail, and a scheduled publish t
 (PUBLISH_AT) when that is still in the future. Uploads are recorded in
 data/uploads.json so the same version is never uploaded twice.
 
-Each upload is also added to themed playlists (see scripts/playlists.py), and every run
-adds a few older uploads that are not in a playlist yet, so the playlists fill up over time.
+After the uploads, each run adds up to BACKFILL_PER_RUN uploads that are not in a playlist
+yet (newest ones included) to themed playlists (see scripts/playlists.py), with the quota left.
 
 Needs env vars: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (see
 scripts/get_youtube_token.py), and optionally YT_PRIVACY (public / unlisted / private).
@@ -36,11 +36,12 @@ HISTORY = ROOT / "data" / "history.json"
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 CATEGORY_MUSIC = "10"
 LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en", "ja": "ja"}
-# 4 videos a day x 2 languages. Uploads stop early when YouTube reports the daily API quota
-# (10,000 units by default, reset at midnight Pacific time) is used up; the rest stay pending
-# and a later run of the workflow uploads them.
-MAX_PER_RUN = 8
-# Older uploads added to playlists per run, 2 x 50 quota units each, on top of the new uploads.
+# 3 videos a day x 2 languages: 6 x (1,600 upload + 50 thumbnail) = 9,900 of the default
+# 10,000 daily units (reset at midnight Pacific time). Uploads stop cleanly if the quota runs
+# out; the rest stay pending and a later run of the workflow uploads them.
+MAX_PER_RUN = 6
+# Uploads are added to playlists (2 x 50 units each) only after all uploads of the run, with
+# whatever quota is left, so playlists never cost an upload; the rest wait for a later run.
 BACKFILL_PER_RUN = 6
 # A publish time closer than this is treated as "now": YouTube needs some lead time.
 MIN_LEAD = datetime.timedelta(minutes=15)
@@ -164,7 +165,8 @@ def backfill_playlists(lists, uploads, history):
     """Add older uploads that are in no playlist yet, a few per run."""
     if lists.disabled:
         return
-    todo = [u for u in uploads if not isinstance(u.get("playlists"), list)][:BACKFILL_PER_RUN]
+    # Newest first, so today's uploads join their playlists before the old backlog.
+    todo = [u for u in reversed(uploads) if not isinstance(u.get("playlists"), list)][:BACKFILL_PER_RUN]
     if todo:
         print(f"Adding {len(todo)} older uploads to playlists")
     for entry in todo:
@@ -232,8 +234,7 @@ def upload_all(youtube, lists, jobs, uploads, history, privacy):
         }
         uploads.append(entry)
         # Save after every upload so a later failure never causes a duplicate.
-        save(uploads)
-        add_to_playlists(lists, entry, meta, history)
+        # Playlists come afterwards in backfill_playlists, which picks up this entry.
         save(uploads)
 
 
