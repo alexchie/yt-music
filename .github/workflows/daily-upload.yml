@@ -6,8 +6,13 @@ on:
   workflow_run:
     workflows: ["Daily video"]
     types: [completed]
+  # Several times a day: a fallback for missed triggers, and uploads that hit YouTube's daily
+  # API quota are retried after it resets at midnight Pacific time (16:00 Taiwan, 15:00 in summer).
   schedule:
     - cron: "10 23 * * *" # 07:10 Taiwan time
+    - cron: "10 3 * * *" # 11:10
+    - cron: "20 8 * * *" # 16:20, just after the quota reset
+    - cron: "10 12 * * *" # 20:10
   workflow_dispatch:
 
 permissions:
@@ -24,6 +29,8 @@ jobs:
       DRIVE_OUTPUT_FOLDER: ${{ vars.DRIVE_OUTPUT_FOLDER || 'YT Music Output' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:

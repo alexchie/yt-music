@@ -20,8 +20,18 @@
       "publish": "08:00"
     },
     {
+      "id": "noon",
+      "publish": "12:00",
+      "from_pool": true
+    },
+    {
+      "id": "eve",
+      "publish": "17:00",
+      "from_pool": true
+    },
+    {
       "id": "pm",
-      "publish": "20:00",
+      "publish": "21:00",
       "from_pool": true
     }
   ]

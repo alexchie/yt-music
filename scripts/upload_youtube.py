@@ -35,11 +35,12 @@ UPLOADS = ROOT / "data" / "uploads.json"
 HISTORY = ROOT / "data" / "history.json"
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 CATEGORY_MUSIC = "10"
-LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en"}
-MAX_PER_RUN = 4  # 4 uploads + thumbnails stay well inside the 10,000 unit daily quota
-# Older uploads added to playlists per run, 2 x 50 quota units each, on top of the new uploads
-# (4 x (1,600 upload + 50 thumbnail + 2 x 50 playlist) = 7,000 units). The workflow can run
-# twice in one quota day, and creating the 16 playlists the first time costs 800 more.
+LANGUAGE_CODES = {"zh": "zh-Hant", "en": "en", "ja": "ja"}
+# 4 videos a day x 2 languages. Uploads stop early when YouTube reports the daily API quota
+# (10,000 units by default, reset at midnight Pacific time) is used up; the rest stay pending
+# and a later run of the workflow uploads them.
+MAX_PER_RUN = 8
+# Older uploads added to playlists per run, 2 x 50 quota units each, on top of the new uploads.
 BACKFILL_PER_RUN = 6
 # A publish time closer than this is treated as "now": YouTube needs some lead time.
 MIN_LEAD = datetime.timedelta(minutes=15)
@@ -66,14 +67,15 @@ def parse_description_file(path):
 def pending(folder, done):
     """(video, description file, cover) for every language version not uploaded yet, oldest first."""
     out = []
-    for desc in sorted(folder.glob("*_description.txt")):
-        m = re.match(r"(.+)_(zh|en)_description\.txt$", desc.name)
+    for desc in folder.glob("*_description.txt"):
+        m = re.match(r"(.+)_([a-z]{2})_description\.txt$", desc.name)
         if not m or desc.name in done:
             continue
         video = folder / f"{m.group(1)}.mp4"
         if video.exists():
             out.append((video, desc, folder / f"{m.group(1)}_{m.group(2)}_cover.jpg"))
-    return out
+    # By publish time, so the earliest slot of the day goes up first when quota runs short.
+    return sorted(out, key=lambda job: (parse_description_file(job[1])["publish_at"] or datetime.datetime.min.replace(tzinfo=datetime.timezone.utc), job[1].name))
 
 
 def youtube_client():
@@ -193,7 +195,15 @@ def upload_all(youtube, lists, jobs, uploads, history, privacy):
         publish_at = meta["publish_at"] if meta["publish_at"] and meta["publish_at"] - now > MIN_LEAD else None
         when = f"scheduled for {publish_at.isoformat()}" if publish_at else privacy
         print(f"Uploading {desc.name} ({when}): {meta['title']}")
-        response = upload(youtube, video, meta, privacy, publish_at)
+        try:
+            response = upload(youtube, video, meta, privacy, publish_at)
+        except HttpError as e:
+            if "quota" not in str(e).lower() and "uploadLimitExceeded" not in str(e):
+                raise
+            left = len(jobs) - jobs.index((video, desc, cover))
+            print(f"::warning::YouTube daily limit reached ({e.reason}); {left} upload(s) left for a later run.")
+            lists.disabled = True  # no quota left for playlists either
+            return
         video_id = response["id"]
         actual_privacy = response.get("status", {}).get("privacyStatus", privacy)
         print(f"Uploaded: https://youtu.be/{video_id} ({actual_privacy})")
