@@ -1695,7 +1695,15 @@
     "privacy": "private",
     "publish_at": "2026-11-27T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-27T01:17:09+00:00"
+    "uploaded_at": "2026-11-27T01:17:09+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
   },
   {
     "file": "2026-11-27_pm_Christmas-Eve-Eve_zh_description.txt",
@@ -1707,7 +1715,15 @@
     "privacy": "private",
     "publish_at": "2026-11-27T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-27T01:17:17+00:00"
+    "uploaded_at": "2026-11-27T01:17:17+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "聖誕 lofi 🎄｜溫暖的節日歌單"
+    ]
   },
   {
     "file": "2026-11-28_am_First-Lights-Up_en_description.txt",
@@ -1719,7 +1735,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-28T00:53:35+00:00"
+    "uploaded_at": "2026-11-28T00:53:35+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
   },
   {
     "file": "2026-11-28_am_First-Lights-Up_zh_description.txt",
@@ -1731,7 +1755,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-28T00:53:42+00:00"
+    "uploaded_at": "2026-11-28T00:53:42+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "聖誕 lofi 🎄｜溫暖的節日歌單"
+    ]
   },
   {
     "file": "2026-11-28_pm_2am-Convenience-Store_en_description.txt",
@@ -1743,7 +1775,13 @@
     "privacy": "private",
     "publish_at": "2026-11-28T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-28T00:53:50+00:00"
+    "uploaded_at": "2026-11-28T00:53:50+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
   },
   {
     "file": "2026-11-28_pm_2am-Convenience-Store_zh_description.txt",
@@ -1755,7 +1793,13 @@
     "privacy": "private",
     "publish_at": "2026-11-28T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-28T00:53:57+00:00"
+    "uploaded_at": "2026-11-28T00:53:57+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂"
+    ]
   },
   {
     "file": "2026-11-29_am_Evergreen-Sunday_en_description.txt",
