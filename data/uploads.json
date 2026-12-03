@@ -1479,7 +1479,15 @@
     "privacy": "private",
     "publish_at": "2026-11-23T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-22T22:45:05+00:00"
+    "uploaded_at": "2026-11-22T22:45:05+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-23_am_Crisp-Air-Warm-Room_zh_description.txt",
@@ -1491,7 +1499,15 @@
     "privacy": "private",
     "publish_at": "2026-11-23T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-22T22:45:12+00:00"
+    "uploaded_at": "2026-11-22T22:45:12+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-23_pm_Harbor-at-Dawn_en_description.txt",
@@ -1503,7 +1519,13 @@
     "privacy": "private",
     "publish_at": "2026-11-23T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-22T22:45:20+00:00"
+    "uploaded_at": "2026-11-22T22:45:20+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
   },
   {
     "file": "2026-11-23_pm_Harbor-at-Dawn_zh_description.txt",
@@ -1515,7 +1537,13 @@
     "privacy": "private",
     "publish_at": "2026-11-23T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-22T22:45:29+00:00"
+    "uploaded_at": "2026-11-22T22:45:29+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   },
   {
     "file": "2026-11-24_am_Brick-and-Drizzle_en_description.txt",
@@ -1527,7 +1555,13 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-24T03:54:53+00:00"
+    "uploaded_at": "2026-11-24T03:54:53+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "Rainy Day Lofi 🌧 cozy beats for rainy days"
+    ]
   },
   {
     "file": "2026-11-24_am_Brick-and-Drizzle_zh_description.txt",
@@ -1539,7 +1573,13 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-24T03:55:02+00:00"
+    "uploaded_at": "2026-11-24T03:55:02+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "雨天 lofi 🌧｜下雨天聽的放鬆音樂"
+    ]
   },
   {
     "file": "2026-11-24_pm_Painter-s-Studio_en_description.txt",
