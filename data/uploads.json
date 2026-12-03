@@ -1551,7 +1551,13 @@
     "privacy": "private",
     "publish_at": "2026-11-24T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-24T03:55:14+00:00"
+    "uploaded_at": "2026-11-24T03:55:14+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-24_pm_Painter-s-Studio_zh_description.txt",
@@ -1563,7 +1569,13 @@
     "privacy": "private",
     "publish_at": "2026-11-24T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-24T03:55:24+00:00"
+    "uploaded_at": "2026-11-24T03:55:24+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-25_am_Snow-on-the-Far-Peaks_en_description.txt",
@@ -1575,7 +1587,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-25T01:43:10+00:00"
+    "uploaded_at": "2026-11-25T01:43:10+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-25_am_Snow-on-the-Far-Peaks_zh_description.txt",
@@ -1587,7 +1607,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-25T01:43:19+00:00"
+    "uploaded_at": "2026-11-25T01:43:19+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-25_pm_Sea-of-Clouds_en_description.txt",
@@ -1599,7 +1627,13 @@
     "privacy": "private",
     "publish_at": "2026-11-25T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-25T01:43:30+00:00"
+    "uploaded_at": "2026-11-25T01:43:30+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
   },
   {
     "file": "2026-11-25_pm_Sea-of-Clouds_zh_description.txt",
@@ -1611,7 +1645,13 @@
     "privacy": "private",
     "publish_at": "2026-11-25T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-25T01:43:44+00:00"
+    "uploaded_at": "2026-11-25T01:43:44+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   },
   {
     "file": "2026-11-26_am_A-Table-for-Everyone_en_description.txt",
