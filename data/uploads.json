@@ -2128,5 +2128,121 @@
     "playlists": [
       "勉強・集中用 lofi 📚 歌なし作業用BGM"
     ]
+  },
+  {
+    "file": "2026-12-04_am_City-Lights-in-December_en_description.txt",
+    "video_file": "2026-12-04_am_City-Lights-in-December.mp4",
+    "lang": "en",
+    "video_id": "yU5KXOrS3xU",
+    "url": "https://youtu.be/yU5KXOrS3xU",
+    "title": "christmas city lofi 🌃 holiday lights coming on across the city | friday night beats",
+    "privacy": "private",
+    "publish_at": "2026-12-04T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-03T19:28:50+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-04_am_City-Lights-in-December_ja_description.txt",
+    "video_file": "2026-12-04_am_City-Lights-in-December.mp4",
+    "lang": "ja",
+    "video_id": "1cIuLm2cIG4",
+    "url": "https://youtu.be/1cIuLm2cIG4",
+    "title": "クリスマスの街lofi 🌃 街に灯りがともる金曜の夜｜チルBGM",
+    "privacy": "private",
+    "publish_at": "2026-12-04T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-03T19:28:58+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-04_mid_Park-Bench-in-Autumn_en_description.txt",
+    "video_file": "2026-12-04_mid_Park-Bench-in-Autumn.mp4",
+    "lang": "en",
+    "video_id": "3NciUsNgpyM",
+    "url": "https://youtu.be/3NciUsNgpyM",
+    "title": "autumn park bench 🍁 relaxing lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-04T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-03T19:29:08+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
+  },
+  {
+    "file": "2026-12-04_mid_Park-Bench-in-Autumn_ja_description.txt",
+    "video_file": "2026-12-04_mid_Park-Bench-in-Autumn.mp4",
+    "lang": "ja",
+    "video_id": "kdJUKyFddI8",
+    "url": "https://youtu.be/kdJUKyFddI8",
+    "title": "秋の公園のベンチ 🍁 リラックスできるlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-04T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-03T19:29:16+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "秋の lofi 🍂 ゆっくりした秋の日のBGM"
+    ]
+  },
+  {
+    "file": "2026-12-04_pm_Lighthouse-Night_en_description.txt",
+    "video_file": "2026-12-04_pm_Lighthouse-Night.mp4",
+    "lang": "en",
+    "video_id": "7ZZrcSu8Tw8",
+    "url": "https://youtu.be/7ZZrcSu8Tw8",
+    "title": "lighthouse night 🗼 quiet sleep lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-04T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-03T19:29:24+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
+  },
+  {
+    "file": "2026-12-04_pm_Lighthouse-Night_ja_description.txt",
+    "video_file": "2026-12-04_pm_Lighthouse-Night.mp4",
+    "lang": "ja",
+    "video_id": "_wgVmiS7HEk",
+    "url": "https://youtu.be/_wgVmiS7HEk",
+    "title": "灯台の夜 🗼 静かに眠れるlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-04T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-03T19:29:31+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM"
+    ]
   }
 ]
