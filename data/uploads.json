@@ -975,7 +975,13 @@
     "privacy": "private",
     "publish_at": "2026-11-12T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-11T23:47:03+00:00"
+    "uploaded_at": "2026-11-11T23:47:03+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
   },
   {
     "file": "2026-11-12_pm_Forest-in-the-Fog_zh_description.txt",
@@ -987,7 +993,13 @@
     "privacy": "private",
     "publish_at": "2026-11-12T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-11T23:47:10+00:00"
+    "uploaded_at": "2026-11-11T23:47:10+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   },
   {
     "file": "2026-11-13_am_Friday-Records-Night_en_description.txt",
@@ -999,7 +1011,13 @@
     "privacy": "private",
     "publish_at": "2026-11-13T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-12T22:59:30+00:00"
+    "uploaded_at": "2026-11-12T22:59:30+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
   },
   {
     "file": "2026-11-13_am_Friday-Records-Night_zh_description.txt",
@@ -1011,7 +1029,13 @@
     "privacy": "private",
     "publish_at": "2026-11-13T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-12T22:59:39+00:00"
+    "uploaded_at": "2026-11-12T22:59:39+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂"
+    ]
   },
   {
     "file": "2026-11-13_pm_Lanterns-on-the-Way-Home_en_description.txt",
@@ -1023,7 +1047,13 @@
     "privacy": "private",
     "publish_at": "2026-11-13T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-12T22:59:46+00:00"
+    "uploaded_at": "2026-11-12T22:59:46+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
   },
   {
     "file": "2026-11-13_pm_Lanterns-on-the-Way-Home_zh_description.txt",
@@ -1035,7 +1065,13 @@
     "privacy": "private",
     "publish_at": "2026-11-13T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-12T22:59:52+00:00"
+    "uploaded_at": "2026-11-12T22:59:52+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂"
+    ]
   },
   {
     "file": "2026-11-14_am_Mountain-Air-Saturday_en_description.txt",
