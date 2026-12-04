@@ -1119,7 +1119,15 @@
     "privacy": "private",
     "publish_at": "2026-11-15T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-14T21:48:47+00:00"
+    "uploaded_at": "2026-11-14T21:48:47+00:00",
+    "playlist_keys": [
+      "morning",
+      "winter"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-15_pm_Early-Winter-Morning_zh_description.txt",
@@ -1131,7 +1139,15 @@
     "privacy": "private",
     "publish_at": "2026-11-15T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-14T21:49:00+00:00"
+    "uploaded_at": "2026-11-14T21:49:00+00:00",
+    "playlist_keys": [
+      "morning",
+      "winter"
+    ],
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-16_am_Quiet-Luxury-Monday_en_description.txt",
@@ -1143,7 +1159,13 @@
     "privacy": "private",
     "publish_at": "2026-11-16T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-15T22:07:01+00:00"
+    "uploaded_at": "2026-11-15T22:07:01+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-16_am_Quiet-Luxury-Monday_zh_description.txt",
@@ -1155,7 +1177,13 @@
     "privacy": "private",
     "publish_at": "2026-11-16T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-15T22:07:10+00:00"
+    "uploaded_at": "2026-11-15T22:07:10+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-16_pm_Japanese-Garden_en_description.txt",
@@ -1167,7 +1195,13 @@
     "privacy": "private",
     "publish_at": "2026-11-16T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-15T22:07:19+00:00"
+    "uploaded_at": "2026-11-15T22:07:19+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-16_pm_Japanese-Garden_zh_description.txt",
@@ -1179,7 +1213,13 @@
     "privacy": "private",
     "publish_at": "2026-11-16T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-15T22:07:26+00:00"
+    "uploaded_at": "2026-11-15T22:07:26+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-17_am_Sage-and-Steam_en_description.txt",
