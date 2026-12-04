@@ -1407,7 +1407,13 @@
     "privacy": "private",
     "publish_at": "2026-11-21T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-20T23:27:42+00:00"
+    "uploaded_at": "2026-11-20T23:27:42+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
   },
   {
     "file": "2026-11-21_pm_Flower-Shop-Morning_zh_description.txt",
@@ -1419,7 +1425,13 @@
     "privacy": "private",
     "publish_at": "2026-11-21T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-20T23:27:50+00:00"
+    "uploaded_at": "2026-11-20T23:27:50+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   },
   {
     "file": "2026-11-22_am_Sunday-Above-the-City_en_description.txt",
@@ -1431,7 +1443,13 @@
     "privacy": "private",
     "publish_at": "2026-11-22T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-21T22:31:30+00:00"
+    "uploaded_at": "2026-11-21T22:31:30+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-11-22_am_Sunday-Above-the-City_zh_description.txt",
@@ -1443,7 +1461,13 @@
     "privacy": "private",
     "publish_at": "2026-11-22T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-21T22:31:37+00:00"
+    "uploaded_at": "2026-11-21T22:31:37+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-11-22_pm_Oranges-by-the-Heater_en_description.txt",
@@ -1455,7 +1479,15 @@
     "privacy": "private",
     "publish_at": "2026-11-22T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-21T22:31:46+00:00"
+    "uploaded_at": "2026-11-21T22:31:46+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-22_pm_Oranges-by-the-Heater_zh_description.txt",
@@ -1467,7 +1499,15 @@
     "privacy": "private",
     "publish_at": "2026-11-22T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-21T22:31:54+00:00"
+    "uploaded_at": "2026-11-21T22:31:54+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-23_am_Crisp-Air-Warm-Room_en_description.txt",
