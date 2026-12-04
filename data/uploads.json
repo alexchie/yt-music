@@ -1047,7 +1047,15 @@
     "privacy": "private",
     "publish_at": "2026-11-14T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-13T22:55:51+00:00"
+    "uploaded_at": "2026-11-13T22:55:51+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-14_am_Mountain-Air-Saturday_zh_description.txt",
@@ -1059,7 +1067,15 @@
     "privacy": "private",
     "publish_at": "2026-11-14T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-13T22:56:12+00:00"
+    "uploaded_at": "2026-11-13T22:56:12+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-14_pm_Bookshop-Attic_en_description.txt",
@@ -1071,7 +1087,13 @@
     "privacy": "private",
     "publish_at": "2026-11-14T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-13T22:56:27+00:00"
+    "uploaded_at": "2026-11-13T22:56:27+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-14_pm_Bookshop-Attic_zh_description.txt",
@@ -1083,7 +1105,13 @@
     "privacy": "private",
     "publish_at": "2026-11-14T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-13T22:56:40+00:00"
+    "uploaded_at": "2026-11-13T22:56:40+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-15_am_Slow-Baking-Sunday_en_description.txt",
@@ -1095,7 +1123,15 @@
     "privacy": "private",
     "publish_at": "2026-11-15T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-14T21:48:24+00:00"
+    "uploaded_at": "2026-11-14T21:48:24+00:00",
+    "playlist_keys": [
+      "cozy",
+      "autumn"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-15_am_Slow-Baking-Sunday_zh_description.txt",
@@ -1107,7 +1143,15 @@
     "privacy": "private",
     "publish_at": "2026-11-15T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-14T21:48:34+00:00"
+    "uploaded_at": "2026-11-14T21:48:34+00:00",
+    "playlist_keys": [
+      "cozy",
+      "autumn"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-15_pm_Early-Winter-Morning_en_description.txt",
