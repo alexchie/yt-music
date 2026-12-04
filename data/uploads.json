@@ -1335,7 +1335,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T23:55:16+00:00"
+    "uploaded_at": "2026-11-19T23:55:16+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-20_am_Somewhere-Warm_zh_description.txt",
@@ -1347,7 +1355,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T23:55:28+00:00"
+    "uploaded_at": "2026-11-19T23:55:28+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-20_pm_Rainy-Night-Train_en_description.txt",
@@ -1359,7 +1375,13 @@
     "privacy": "private",
     "publish_at": "2026-11-20T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T23:55:39+00:00"
+    "uploaded_at": "2026-11-19T23:55:39+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "Rainy Day Lofi 🌧 cozy beats for rainy days"
+    ]
   },
   {
     "file": "2026-11-20_pm_Rainy-Night-Train_zh_description.txt",
@@ -1371,7 +1393,13 @@
     "privacy": "private",
     "publish_at": "2026-11-20T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T23:55:51+00:00"
+    "uploaded_at": "2026-11-19T23:55:51+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "雨天 lofi 🌧｜下雨天聽的放鬆音樂"
+    ]
   },
   {
     "file": "2026-11-21_am_Velvet-Night-In_en_description.txt",
@@ -1383,7 +1411,13 @@
     "privacy": "private",
     "publish_at": "2026-11-21T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-20T23:27:21+00:00"
+    "uploaded_at": "2026-11-20T23:27:21+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
   },
   {
     "file": "2026-11-21_am_Velvet-Night-In_zh_description.txt",
@@ -1395,7 +1429,13 @@
     "privacy": "private",
     "publish_at": "2026-11-21T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-20T23:27:32+00:00"
+    "uploaded_at": "2026-11-20T23:27:32+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂"
+    ]
   },
   {
     "file": "2026-11-21_pm_Flower-Shop-Morning_en_description.txt",
