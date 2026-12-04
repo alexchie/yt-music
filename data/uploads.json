@@ -1263,7 +1263,15 @@
     "privacy": "private",
     "publish_at": "2026-11-18T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-18T00:40:25+00:00"
+    "uploaded_at": "2026-11-18T00:40:25+00:00",
+    "playlist_keys": [
+      "night",
+      "autumn"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-18_pm_Pumpkin-Soup-Night_zh_description.txt",
@@ -1275,7 +1283,15 @@
     "privacy": "private",
     "publish_at": "2026-11-18T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-18T00:40:41+00:00"
+    "uploaded_at": "2026-11-18T00:40:41+00:00",
+    "playlist_keys": [
+      "night",
+      "autumn"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-19_am_Morning-Pages_en_description.txt",
@@ -1287,7 +1303,13 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T00:15:26+00:00"
+    "uploaded_at": "2026-11-19T00:15:26+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-19_am_Morning-Pages_zh_description.txt",
@@ -1299,7 +1321,13 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T00:15:43+00:00"
+    "uploaded_at": "2026-11-19T00:15:43+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-19_pm_Lakeside-Cabin-Nap_en_description.txt",
@@ -1311,7 +1339,13 @@
     "privacy": "private",
     "publish_at": "2026-11-19T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T00:16:35+00:00"
+    "uploaded_at": "2026-11-19T00:16:35+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-11-19_pm_Lakeside-Cabin-Nap_zh_description.txt",
@@ -1323,7 +1357,13 @@
     "privacy": "private",
     "publish_at": "2026-11-19T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-19T00:17:24+00:00"
+    "uploaded_at": "2026-11-19T00:17:24+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-11-20_am_Somewhere-Warm_en_description.txt",
