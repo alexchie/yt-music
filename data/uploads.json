@@ -903,7 +903,13 @@
     "privacy": "private",
     "publish_at": "2026-11-11T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T22:37:25+00:00"
+    "uploaded_at": "2026-11-10T22:37:25+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "Rainy Day Lofi 🌧 cozy beats for rainy days"
+    ]
   },
   {
     "file": "2026-11-11_am_Rainy-City-Wednesday_zh_description.txt",
@@ -915,7 +921,13 @@
     "privacy": "private",
     "publish_at": "2026-11-11T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T22:37:33+00:00"
+    "uploaded_at": "2026-11-10T22:37:33+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "雨天 lofi 🌧｜下雨天聽的放鬆音樂"
+    ]
   },
   {
     "file": "2026-11-11_pm_Sunlit-Living-Room_en_description.txt",
@@ -927,7 +939,13 @@
     "privacy": "private",
     "publish_at": "2026-11-11T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T22:37:41+00:00"
+    "uploaded_at": "2026-11-10T22:37:41+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-11-11_pm_Sunlit-Living-Room_zh_description.txt",
@@ -939,7 +957,13 @@
     "privacy": "private",
     "publish_at": "2026-11-11T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T22:37:51+00:00"
+    "uploaded_at": "2026-11-10T22:37:51+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-11-12_am_Marble-and-Maple_en_description.txt",
@@ -951,7 +975,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-11T23:46:48+00:00"
+    "uploaded_at": "2026-11-11T23:46:48+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-12_am_Marble-and-Maple_zh_description.txt",
@@ -963,7 +995,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-11T23:46:55+00:00"
+    "uploaded_at": "2026-11-11T23:46:55+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-12_pm_Forest-in-the-Fog_en_description.txt",
