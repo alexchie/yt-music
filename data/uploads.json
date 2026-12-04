@@ -1191,7 +1191,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-17T01:08:45+00:00"
+    "uploaded_at": "2026-11-17T01:08:45+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-17_am_Sage-and-Steam_zh_description.txt",
@@ -1203,7 +1211,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-17T01:09:01+00:00"
+    "uploaded_at": "2026-11-17T01:09:01+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-17_pm_Rooftop-Stars_en_description.txt",
@@ -1215,7 +1231,13 @@
     "privacy": "private",
     "publish_at": "2026-11-17T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-17T01:09:21+00:00"
+    "uploaded_at": "2026-11-17T01:09:21+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
   },
   {
     "file": "2026-11-17_pm_Rooftop-Stars_zh_description.txt",
@@ -1227,7 +1249,13 @@
     "privacy": "private",
     "publish_at": "2026-11-17T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-17T01:09:41+00:00"
+    "uploaded_at": "2026-11-17T01:09:41+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂"
+    ]
   },
   {
     "file": "2026-11-18_am_Thankful-Golden-Hour_en_description.txt",
@@ -1239,7 +1267,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-18T00:39:52+00:00"
+    "uploaded_at": "2026-11-18T00:39:52+00:00",
+    "playlist_keys": [
+      "night",
+      "autumn"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-18_am_Thankful-Golden-Hour_zh_description.txt",
@@ -1251,7 +1287,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-18T00:40:07+00:00"
+    "uploaded_at": "2026-11-18T00:40:07+00:00",
+    "playlist_keys": [
+      "night",
+      "autumn"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-18_pm_Pumpkin-Soup-Night_en_description.txt",
