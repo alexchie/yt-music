@@ -2688,5 +2688,125 @@
     "playlists": [
       "夜の lofi 🌙 夜ふかしのためのチルBGM"
     ]
+  },
+  {
+    "file": "2026-12-05_am_Gingerbread-Saturday_en_description.txt",
+    "video_file": "2026-12-05_am_Gingerbread-Saturday.mp4",
+    "lang": "en",
+    "video_id": "YbukH0fRJqM",
+    "url": "https://youtu.be/YbukH0fRJqM",
+    "title": "christmas lofi for baking 🍪 gingerbread in the oven on a cozy saturday",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T00:32:12+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-05_am_Gingerbread-Saturday_ja_description.txt",
+    "video_file": "2026-12-05_am_Gingerbread-Saturday.mp4",
+    "lang": "ja",
+    "video_id": "8UokI6Quu9M",
+    "url": "https://youtu.be/8UokI6Quu9M",
+    "title": "クリスマスlofi 🍪 ジンジャーブレッドを焼く土曜日｜お菓子づくりBGM",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T00:32:22+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "おうち時間 lofi 🛋 のんびり過ごすリラックスBGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-05_mid_Yarn-and-Tea_en_description.txt",
+    "video_file": "2026-12-05_mid_Yarn-and-Tea.mp4",
+    "lang": "en",
+    "video_id": "2_FDdPKk07M",
+    "url": "https://youtu.be/2_FDdPKk07M",
+    "title": "winter night knitting 🧶 cozy lofi at home",
+    "privacy": "private",
+    "publish_at": "2026-12-05T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T00:32:38+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-05_mid_Yarn-and-Tea_ja_description.txt",
+    "video_file": "2026-12-05_mid_Yarn-and-Tea.mp4",
+    "lang": "ja",
+    "video_id": "RHMTkWCX6Dk",
+    "url": "https://youtu.be/RHMTkWCX6Dk",
+    "title": "冬の夜の編みもの 🧶 おうちで聴くcozyなlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-05T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T00:32:55+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "おうち時間 lofi 🛋 のんびり過ごすリラックスBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-05_pm_Bamboo-Path_en_description.txt",
+    "video_file": "2026-12-05_pm_Bamboo-Path.mp4",
+    "lang": "en",
+    "video_id": "Pa1YuDq0h94",
+    "url": "https://youtu.be/Pa1YuDq0h94",
+    "title": "bamboo forest path 🎋 zen walking lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-05T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T00:33:09+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
+  },
+  {
+    "file": "2026-12-05_pm_Bamboo-Path_ja_description.txt",
+    "video_file": "2026-12-05_pm_Bamboo-Path.mp4",
+    "lang": "ja",
+    "video_id": "qH6IoRY2Yvs",
+    "url": "https://youtu.be/qH6IoRY2Yvs",
+    "title": "竹林の小径 🎋 禅の散歩lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-05T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T00:33:25+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "秋の lofi 🍂 ゆっくりした秋の日のBGM"
+    ]
   }
 ]
