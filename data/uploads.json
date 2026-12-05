@@ -759,7 +759,13 @@
     "privacy": "private",
     "publish_at": "2026-11-08T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-07T21:09:48+00:00"
+    "uploaded_at": "2026-11-07T21:09:48+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-11-08_am_Indoor-Jungle-Sunday_zh_description.txt",
@@ -771,7 +777,13 @@
     "privacy": "private",
     "publish_at": "2026-11-08T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-07T21:09:58+00:00"
+    "uploaded_at": "2026-11-07T21:09:58+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-11-08_pm_Train-Window_en_description.txt",
@@ -783,7 +795,13 @@
     "privacy": "private",
     "publish_at": "2026-11-08T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-07T21:10:07+00:00"
+    "uploaded_at": "2026-11-07T21:10:07+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-08_pm_Train-Window_zh_description.txt",
@@ -795,7 +813,13 @@
     "privacy": "private",
     "publish_at": "2026-11-08T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-07T21:10:16+00:00"
+    "uploaded_at": "2026-11-07T21:10:16+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-09_am_Clean-Desk-Monday_en_description.txt",
@@ -807,7 +831,13 @@
     "privacy": "private",
     "publish_at": "2026-11-09T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-08T21:28:40+00:00"
+    "uploaded_at": "2026-11-08T21:28:40+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
   },
   {
     "file": "2026-11-09_am_Clean-Desk-Monday_zh_description.txt",
@@ -819,7 +849,13 @@
     "privacy": "private",
     "publish_at": "2026-11-09T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-08T21:28:54+00:00"
+    "uploaded_at": "2026-11-08T21:28:54+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "讀書專注 lofi 📚｜無人聲讀書工作音樂"
+    ]
   },
   {
     "file": "2026-11-09_pm_Greenhouse-Morning_en_description.txt",
