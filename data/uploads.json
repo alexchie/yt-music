@@ -3028,5 +3028,117 @@
       "勉強・集中用 lofi 📚 歌なし作業用BGM",
       "秋の lofi 🍂 ゆっくりした秋の日のBGM"
     ]
+  },
+  {
+    "file": "2026-12-06_am_Holiday-Records-Sunday_en_description.txt",
+    "video_file": "2026-12-06_am_Holiday-Records-Sunday.mp4",
+    "lang": "en",
+    "video_id": "5YsYW-LuDWk",
+    "url": "https://youtu.be/5YsYW-LuDWk",
+    "title": "vintage christmas lofi 🎄 old holiday records on a rainy december sunday",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T23:51:31+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-06_am_Holiday-Records-Sunday_ja_description.txt",
+    "video_file": "2026-12-06_am_Holiday-Records-Sunday.mp4",
+    "lang": "ja",
+    "video_id": "21cMzx8jRjU",
+    "url": "https://youtu.be/21cMzx8jRjU",
+    "title": "ヴィンテージ・クリスマスlofi 🎄 雨の12月の日曜、古いホリデーレコード｜レコードBGM",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T23:51:37+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "おうち時間 lofi 🛋 のんびり過ごすリラックスBGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-06_mid_Tiny-Rooftop-Room_en_description.txt",
+    "video_file": "2026-12-06_mid_Tiny-Rooftop-Room.mp4",
+    "lang": "en",
+    "video_id": "OT8Pg7To1dQ",
+    "url": "https://youtu.be/OT8Pg7To1dQ",
+    "title": "tiny rooftop room 🏠 chill lofi for a night alone",
+    "privacy": "private",
+    "publish_at": "2026-12-06T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T23:51:44+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
+  },
+  {
+    "file": "2026-12-06_mid_Tiny-Rooftop-Room_ja_description.txt",
+    "video_file": "2026-12-06_mid_Tiny-Rooftop-Room.mp4",
+    "lang": "ja",
+    "video_id": "aITYMdRPAOk",
+    "url": "https://youtu.be/aITYMdRPAOk",
+    "title": "屋上の小さな部屋 🏠 ひとりの夜に聴くチルなlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-06T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T23:51:51+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM"
+    ]
+  },
+  {
+    "file": "2026-12-06_pm_Afternoon-Tea_en_description.txt",
+    "video_file": "2026-12-06_pm_Afternoon-Tea.mp4",
+    "lang": "en",
+    "video_id": "FA-tmUM0GCc",
+    "url": "https://youtu.be/FA-tmUM0GCc",
+    "title": "afternoon tea 🫖 elegant relaxing lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-06T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T23:51:59+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
+  },
+  {
+    "file": "2026-12-06_pm_Afternoon-Tea_ja_description.txt",
+    "video_file": "2026-12-06_pm_Afternoon-Tea.mp4",
+    "lang": "ja",
+    "video_id": "v_dCwOCH7k4",
+    "url": "https://youtu.be/v_dCwOCH7k4",
+    "title": "アフタヌーンティー 🫖 上品でくつろげるlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-06T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-05T23:52:08+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
+    ]
   }
 ]
