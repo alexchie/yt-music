@@ -687,7 +687,13 @@
     "privacy": "private",
     "publish_at": "2026-11-06T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-05T22:54:53+00:00"
+    "uploaded_at": "2026-11-05T22:54:53+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
   },
   {
     "file": "2026-11-06_pm_Corner-Bakery_zh_description.txt",
@@ -699,7 +705,13 @@
     "privacy": "private",
     "publish_at": "2026-11-06T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-05T22:55:01+00:00"
+    "uploaded_at": "2026-11-05T22:55:01+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂"
+    ]
   },
   {
     "file": "2026-11-07_am_Saturday-Tea-Ritual_en_description.txt",
@@ -711,7 +723,13 @@
     "privacy": "private",
     "publish_at": "2026-11-07T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-06T22:26:28+00:00"
+    "uploaded_at": "2026-11-06T22:26:28+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-11-07_am_Saturday-Tea-Ritual_zh_description.txt",
@@ -723,7 +741,13 @@
     "privacy": "private",
     "publish_at": "2026-11-07T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-06T22:26:38+00:00"
+    "uploaded_at": "2026-11-06T22:26:38+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-11-07_pm_Moonlit-Lake_en_description.txt",
@@ -735,7 +759,13 @@
     "privacy": "private",
     "publish_at": "2026-11-07T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-06T22:26:50+00:00"
+    "uploaded_at": "2026-11-06T22:26:50+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls"
+    ]
   },
   {
     "file": "2026-11-07_pm_Moonlit-Lake_zh_description.txt",
@@ -747,7 +777,13 @@
     "privacy": "private",
     "publish_at": "2026-11-07T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-06T22:27:01+00:00"
+    "uploaded_at": "2026-11-06T22:27:01+00:00",
+    "playlist_keys": [
+      "night"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂"
+    ]
   },
   {
     "file": "2026-11-08_am_Indoor-Jungle-Sunday_en_description.txt",
