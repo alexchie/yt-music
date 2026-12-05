@@ -831,7 +831,15 @@
     "privacy": "private",
     "publish_at": "2026-11-09T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-08T21:29:12+00:00"
+    "uploaded_at": "2026-11-08T21:29:12+00:00",
+    "playlist_keys": [
+      "morning",
+      "autumn"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-09_pm_Greenhouse-Morning_zh_description.txt",
@@ -843,7 +851,15 @@
     "privacy": "private",
     "publish_at": "2026-11-09T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-08T21:29:32+00:00"
+    "uploaded_at": "2026-11-08T21:29:32+00:00",
+    "playlist_keys": [
+      "morning",
+      "autumn"
+    ],
+    "playlists": [
+      "早晨咖啡 lofi ☕｜開啟一天的輕快音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-10_am_Late-Night-Reading-Room_en_description.txt",
@@ -855,7 +871,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T00:57:41+00:00"
+    "uploaded_at": "2026-11-10T00:57:41+00:00",
+    "playlist_keys": [
+      "night",
+      "autumn"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-10_am_Late-Night-Reading-Room_zh_description.txt",
@@ -867,7 +891,15 @@
     "privacy": "public",
     "publish_at": null,
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T00:57:51+00:00"
+    "uploaded_at": "2026-11-10T00:57:51+00:00",
+    "playlist_keys": [
+      "night",
+      "autumn"
+    ],
+    "playlists": [
+      "深夜 lofi 🌙｜夜晚放鬆・睡前音樂",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-10_pm_Weekend-Kitchen_en_description.txt",
@@ -879,7 +911,13 @@
     "privacy": "private",
     "publish_at": "2026-11-10T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T00:58:00+00:00"
+    "uploaded_at": "2026-11-10T00:58:00+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in"
+    ]
   },
   {
     "file": "2026-11-10_pm_Weekend-Kitchen_zh_description.txt",
@@ -891,7 +929,13 @@
     "privacy": "private",
     "publish_at": "2026-11-10T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-10T00:58:06+00:00"
+    "uploaded_at": "2026-11-10T00:58:06+00:00",
+    "playlist_keys": [
+      "cozy"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光"
+    ]
   },
   {
     "file": "2026-11-11_am_Rainy-City-Wednesday_en_description.txt",
