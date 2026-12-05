@@ -615,7 +615,15 @@
     "privacy": "private",
     "publish_at": "2026-11-05T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-04T22:52:44+00:00"
+    "uploaded_at": "2026-11-04T22:52:44+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-05_am_Knit-Blanket-Afternoon_zh_description.txt",
@@ -627,7 +635,15 @@
     "privacy": "private",
     "publish_at": "2026-11-05T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-04T22:52:54+00:00"
+    "uploaded_at": "2026-11-04T22:52:54+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-05_pm_Snowy-Window_en_description.txt",
@@ -639,7 +655,15 @@
     "privacy": "private",
     "publish_at": "2026-11-05T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-04T22:53:03+00:00"
+    "uploaded_at": "2026-11-04T22:53:03+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
   },
   {
     "file": "2026-11-05_pm_Snowy-Window_zh_description.txt",
@@ -651,7 +675,15 @@
     "privacy": "private",
     "publish_at": "2026-11-05T20:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-04T22:53:09+00:00"
+    "uploaded_at": "2026-11-04T22:53:09+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "冬天 lofi ❄｜冷天裡的溫暖音樂"
+    ]
   },
   {
     "file": "2026-11-06_am_Cinnamon-Light_en_description.txt",
@@ -663,7 +695,15 @@
     "privacy": "private",
     "publish_at": "2026-11-06T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-05T22:54:39+00:00"
+    "uploaded_at": "2026-11-05T22:54:39+00:00",
+    "playlist_keys": [
+      "cozy",
+      "autumn"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
   },
   {
     "file": "2026-11-06_am_Cinnamon-Light_zh_description.txt",
@@ -675,7 +715,15 @@
     "privacy": "private",
     "publish_at": "2026-11-06T08:00:00+08:00",
     "thumbnail": "set",
-    "uploaded_at": "2026-11-05T22:54:46+00:00"
+    "uploaded_at": "2026-11-05T22:54:46+00:00",
+    "playlist_keys": [
+      "cozy",
+      "autumn"
+    ],
+    "playlists": [
+      "居家放鬆 lofi 🛋｜在家放空的慢時光",
+      "秋天 lofi 🍂｜秋日慢時光"
+    ]
   },
   {
     "file": "2026-11-06_pm_Corner-Bakery_en_description.txt",
