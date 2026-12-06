@@ -3140,5 +3140,117 @@
     "playlists": [
       "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
     ]
+  },
+  {
+    "file": "2026-12-07_am_Winter-Quiet-Luxury_en_description.txt",
+    "video_file": "2026-12-07_am_Winter-Quiet-Luxury.mp4",
+    "lang": "en",
+    "video_id": "Y7pbqosCvDE",
+    "url": "https://youtu.be/Y7pbqosCvDE",
+    "title": "focus lofi 🤍 winter light on travertine | calm, elegant beats for a monday",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-06T23:54:22+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-07_am_Winter-Quiet-Luxury_ja_description.txt",
+    "video_file": "2026-12-07_am_Winter-Quiet-Luxury.mp4",
+    "lang": "ja",
+    "video_id": "OL_HQ8lq1Tk",
+    "url": "https://youtu.be/OL_HQ8lq1Tk",
+    "title": "集中できるlofi 🤍 トラバーチンに冬の光｜月曜日の上品で静かな作業用BGM",
+    "privacy": "public",
+    "publish_at": null,
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-06T23:54:28+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-07_mid_Before-the-Storm_en_description.txt",
+    "video_file": "2026-12-07_mid_Before-the-Storm.mp4",
+    "lang": "en",
+    "video_id": "ZVgpw5J70wU",
+    "url": "https://youtu.be/ZVgpw5J70wU",
+    "title": "before the storm ⛈️ rainy focus lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-07T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-06T23:54:35+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "Rainy Day Lofi 🌧 cozy beats for rainy days"
+    ]
+  },
+  {
+    "file": "2026-12-07_mid_Before-the-Storm_ja_description.txt",
+    "video_file": "2026-12-07_mid_Before-the-Storm.mp4",
+    "lang": "ja",
+    "video_id": "a8ZUOkRs6iI",
+    "url": "https://youtu.be/a8ZUOkRs6iI",
+    "title": "嵐の前 ⛈️ 雨の日の集中lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-07T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-06T23:54:42+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "雨の日の lofi 🌧 雨の日に聴きたい cozy BGM"
+    ]
+  },
+  {
+    "file": "2026-12-07_pm_After-School-Piano_en_description.txt",
+    "video_file": "2026-12-07_pm_After-School-Piano.mp4",
+    "lang": "en",
+    "video_id": "SDloxF6HEVw",
+    "url": "https://youtu.be/SDloxF6HEVw",
+    "title": "after school piano 🎹 nostalgic lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-07T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-06T23:54:51+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
+  },
+  {
+    "file": "2026-12-07_pm_After-School-Piano_ja_description.txt",
+    "video_file": "2026-12-07_pm_After-School-Piano.mp4",
+    "lang": "ja",
+    "video_id": "oFaiAdKHMFI",
+    "url": "https://youtu.be/oFaiAdKHMFI",
+    "title": "放課後のピアノ 🎹 なつかしいlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-07T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-06T23:54:58+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM"
+    ]
   }
 ]
