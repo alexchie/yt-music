@@ -3252,5 +3252,117 @@
     "playlists": [
       "勉強・集中用 lofi 📚 歌なし作業用BGM"
     ]
+  },
+  {
+    "file": "2026-12-08_am_Sunshine-for-Winter-Blues_en_description.txt",
+    "video_file": "2026-12-08_am_Sunshine-for-Winter-Blues.mp4",
+    "lang": "en",
+    "video_id": "dlslSIxPHDo",
+    "url": "https://youtu.be/dlslSIxPHDo",
+    "title": "warm winter lofi 🌞 a little sunshine for the winter blues | december afternoon beats",
+    "privacy": "private",
+    "publish_at": "2026-12-08T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-07T18:03:03+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-08_am_Sunshine-for-Winter-Blues_ja_description.txt",
+    "video_file": "2026-12-08_am_Sunshine-for-Winter-Blues.mp4",
+    "lang": "ja",
+    "video_id": "CG267rxURvU",
+    "url": "https://youtu.be/CG267rxURvU",
+    "title": "あたたかい冬のlofi 🌞 冬の憂うつを晴らす陽だまり｜12月の午後のBGM",
+    "privacy": "private",
+    "publish_at": "2026-12-08T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-07T18:03:15+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-08_mid_New-Year-s-Eve-Eve_en_description.txt",
+    "video_file": "2026-12-08_mid_New-Year-s-Eve-Eve.mp4",
+    "lang": "en",
+    "video_id": "SsWTWoB-zvs",
+    "url": "https://youtu.be/SsWTWoB-zvs",
+    "title": "before new year's eve 🎆 warm year-end lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-08T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-07T18:03:23+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
+  },
+  {
+    "file": "2026-12-08_mid_New-Year-s-Eve-Eve_ja_description.txt",
+    "video_file": "2026-12-08_mid_New-Year-s-Eve-Eve.mp4",
+    "lang": "ja",
+    "video_id": "g-OyBCyHo0o",
+    "url": "https://youtu.be/g-OyBCyHo0o",
+    "title": "大晦日の前夜 🎆 あたたかい年末lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-08T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-07T18:03:33+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM"
+    ]
+  },
+  {
+    "file": "2026-12-08_pm_Coffee-Roastery_en_description.txt",
+    "video_file": "2026-12-08_pm_Coffee-Roastery.mp4",
+    "lang": "en",
+    "video_id": "8D0Nl7URsOQ",
+    "url": "https://youtu.be/8D0Nl7URsOQ",
+    "title": "coffee roastery ☕ lofi for study and work",
+    "privacy": "private",
+    "publish_at": "2026-12-08T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-07T18:03:43+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
+  },
+  {
+    "file": "2026-12-08_pm_Coffee-Roastery_ja_description.txt",
+    "video_file": "2026-12-08_pm_Coffee-Roastery.mp4",
+    "lang": "ja",
+    "video_id": "5vgeOAbU2Gk",
+    "url": "https://youtu.be/5vgeOAbU2Gk",
+    "title": "コーヒー焙煎所 ☕ 勉強と作業のためのカフェlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-08T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-07T18:03:54+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
+    ]
   }
 ]
