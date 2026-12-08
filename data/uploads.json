@@ -3364,5 +3364,121 @@
     "playlists": [
       "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
     ]
+  },
+  {
+    "file": "2026-12-09_am_Pine-and-Peppermint_en_description.txt",
+    "video_file": "2026-12-09_am_Pine-and-Peppermint.mp4",
+    "lang": "en",
+    "video_id": "DFFl_Sj2DYw",
+    "url": "https://youtu.be/DFFl_Sj2DYw",
+    "title": "christmas study lofi 🌲 pine, peppermint tea and a quiet study session",
+    "privacy": "private",
+    "publish_at": "2026-12-09T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-08T17:38:35+00:00",
+    "playlist_keys": [
+      "study",
+      "christmas"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-09_am_Pine-and-Peppermint_ja_description.txt",
+    "video_file": "2026-12-09_am_Pine-and-Peppermint.mp4",
+    "lang": "ja",
+    "video_id": "rYHW3KNu3_Y",
+    "url": "https://youtu.be/rYHW3KNu3_Y",
+    "title": "クリスマス勉強用lofi 🌲 松の枝とペパーミントティーで静かに勉強",
+    "privacy": "private",
+    "publish_at": "2026-12-09T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-08T17:38:45+00:00",
+    "playlist_keys": [
+      "study",
+      "christmas"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-09_mid_Winter-Shore_en_description.txt",
+    "video_file": "2026-12-09_mid_Winter-Shore.mp4",
+    "lang": "en",
+    "video_id": "ezt6HqCQjvo",
+    "url": "https://youtu.be/ezt6HqCQjvo",
+    "title": "winter shore 🌊 quiet lofi for a walk alone",
+    "privacy": "private",
+    "publish_at": "2026-12-09T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-08T17:38:57+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-09_mid_Winter-Shore_ja_description.txt",
+    "video_file": "2026-12-09_mid_Winter-Shore.mp4",
+    "lang": "ja",
+    "video_id": "eYO1VgXrbPg",
+    "url": "https://youtu.be/eYO1VgXrbPg",
+    "title": "冬の海辺 🌊 ひとり散歩の静かなlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-09T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-08T17:39:08+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-09_pm_Attic-Skylight_en_description.txt",
+    "video_file": "2026-12-09_pm_Attic-Skylight.mp4",
+    "lang": "en",
+    "video_id": "yQZZw-8I2jI",
+    "url": "https://youtu.be/yQZZw-8I2jI",
+    "title": "attic skylight ☁️ lofi for doing nothing",
+    "privacy": "private",
+    "publish_at": "2026-12-09T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-08T17:39:16+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
+  },
+  {
+    "file": "2026-12-09_pm_Attic-Skylight_ja_description.txt",
+    "video_file": "2026-12-09_pm_Attic-Skylight.mp4",
+    "lang": "ja",
+    "video_id": "6qzixQRP-fg",
+    "url": "https://youtu.be/6qzixQRP-fg",
+    "title": "屋根裏の天窓 ☁️ 何もしない日のlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-09T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-08T17:39:27+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM"
+    ]
   }
 ]
