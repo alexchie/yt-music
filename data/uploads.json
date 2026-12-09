@@ -3480,5 +3480,117 @@
     "playlists": [
       "勉強・集中用 lofi 📚 歌なし作業用BGM"
     ]
+  },
+  {
+    "file": "2026-12-10_am_Golden-Ornaments_en_description.txt",
+    "video_file": "2026-12-10_am_Golden-Ornaments.mp4",
+    "lang": "en",
+    "video_id": "crLEMBHGnMg",
+    "url": "https://youtu.be/crLEMBHGnMg",
+    "title": "warm christmas lofi 🎄 golden ornaments catching the last light",
+    "privacy": "private",
+    "publish_at": "2026-12-10T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-09T20:05:44+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-10_am_Golden-Ornaments_ja_description.txt",
+    "video_file": "2026-12-10_am_Golden-Ornaments.mp4",
+    "lang": "ja",
+    "video_id": "dgsrm4vxRi0",
+    "url": "https://youtu.be/dgsrm4vxRi0",
+    "title": "あたたかいクリスマスlofi 🎄 夕日を受けて光る金色のオーナメント",
+    "privacy": "private",
+    "publish_at": "2026-12-10T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-09T20:05:54+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-10_mid_Breakfast-on-the-Griddle_en_description.txt",
+    "video_file": "2026-12-10_mid_Breakfast-on-the-Griddle.mp4",
+    "lang": "en",
+    "video_id": "_bJsBU8U6so",
+    "url": "https://youtu.be/_bJsBU8U6so",
+    "title": "breakfast shop morning 🍳 bright lofi to start the day",
+    "privacy": "private",
+    "publish_at": "2026-12-10T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-09T20:06:05+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
+  },
+  {
+    "file": "2026-12-10_mid_Breakfast-on-the-Griddle_ja_description.txt",
+    "video_file": "2026-12-10_mid_Breakfast-on-the-Griddle.mp4",
+    "lang": "ja",
+    "video_id": "9bc7KEyIJ4U",
+    "url": "https://youtu.be/9bc7KEyIJ4U",
+    "title": "朝ごはん屋さんの朝 🍳 一日をはじめる明るいlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-10T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-09T20:06:16+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-10_pm_Lamp-and-Journal_en_description.txt",
+    "video_file": "2026-12-10_pm_Lamp-and-Journal.mp4",
+    "lang": "en",
+    "video_id": "xSDdZ9e9dDE",
+    "url": "https://youtu.be/xSDdZ9e9dDE",
+    "title": "journaling by lamplight 📓 calm lofi before bed",
+    "privacy": "private",
+    "publish_at": "2026-12-10T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-09T20:06:28+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
+  },
+  {
+    "file": "2026-12-10_pm_Lamp-and-Journal_ja_description.txt",
+    "video_file": "2026-12-10_pm_Lamp-and-Journal.mp4",
+    "lang": "ja",
+    "video_id": "3mSjXDASfzQ",
+    "url": "https://youtu.be/3mSjXDASfzQ",
+    "title": "ランプの灯りで日記を 📓 寝る前の穏やかなlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-10T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-09T20:06:39+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM"
+    ]
   }
 ]
