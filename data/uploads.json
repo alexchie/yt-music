@@ -3592,5 +3592,121 @@
     "playlists": [
       "勉強・集中用 lofi 📚 歌なし作業用BGM"
     ]
+  },
+  {
+    "file": "2026-12-11_am_Snowy-Night-Candles_en_description.txt",
+    "video_file": "2026-12-11_am_Snowy-Night-Candles.mp4",
+    "lang": "en",
+    "video_id": "eRtTAwd_-Wg",
+    "url": "https://youtu.be/eRtTAwd_-Wg",
+    "title": "cozy christmas lofi 🕯 candles and snow at the window on a dark friday night",
+    "privacy": "private",
+    "publish_at": "2026-12-11T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-10T21:53:48+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-11_am_Snowy-Night-Candles_ja_description.txt",
+    "video_file": "2026-12-11_am_Snowy-Night-Candles.mp4",
+    "lang": "ja",
+    "video_id": "E2I0o-bASRo",
+    "url": "https://youtu.be/E2I0o-bASRo",
+    "title": "クリスマスlofi 🕯 雪の降る金曜の夜、キャンドルの灯り｜夜のチルBGM",
+    "privacy": "private",
+    "publish_at": "2026-12-11T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-10T21:54:01+00:00",
+    "playlist_keys": [
+      "night",
+      "christmas"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-11_mid_Maple-Valley_en_description.txt",
+    "video_file": "2026-12-11_mid_Maple-Valley.mp4",
+    "lang": "en",
+    "video_id": "1n_3yK2uBNs",
+    "url": "https://youtu.be/1n_3yK2uBNs",
+    "title": "maple valley 🍁 autumn travel lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-11T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-10T21:54:21+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Autumn Lofi 🍂 beats for slow fall days"
+    ]
+  },
+  {
+    "file": "2026-12-11_mid_Maple-Valley_ja_description.txt",
+    "video_file": "2026-12-11_mid_Maple-Valley.mp4",
+    "lang": "ja",
+    "video_id": "k6C2t-Sx7D4",
+    "url": "https://youtu.be/k6C2t-Sx7D4",
+    "title": "もみじの谷 🍁 秋の旅lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-11T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-10T21:54:35+00:00",
+    "playlist_keys": [
+      "study",
+      "autumn"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "秋の lofi 🍂 ゆっくりした秋の日のBGM"
+    ]
+  },
+  {
+    "file": "2026-12-11_pm_Under-the-Eaves_en_description.txt",
+    "video_file": "2026-12-11_pm_Under-the-Eaves.mp4",
+    "lang": "en",
+    "video_id": "9aOI91binj4",
+    "url": "https://youtu.be/9aOI91binj4",
+    "title": "waiting out the rain ☔ chill city lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-11T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-10T21:54:53+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "Rainy Day Lofi 🌧 cozy beats for rainy days"
+    ]
+  },
+  {
+    "file": "2026-12-11_pm_Under-the-Eaves_ja_description.txt",
+    "video_file": "2026-12-11_pm_Under-the-Eaves.mp4",
+    "lang": "ja",
+    "video_id": "wwcLe5E8lh0",
+    "url": "https://youtu.be/wwcLe5E8lh0",
+    "title": "雨宿り ☔ チルな街のlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-11T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-10T21:55:10+00:00",
+    "playlist_keys": [
+      "rain"
+    ],
+    "playlists": [
+      "雨の日の lofi 🌧 雨の日に聴きたい cozy BGM"
+    ]
   }
 ]
