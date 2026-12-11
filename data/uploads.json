@@ -3708,5 +3708,121 @@
     "playlists": [
       "雨の日の lofi 🌧 雨の日に聴きたい cozy BGM"
     ]
+  },
+  {
+    "file": "2026-12-12_am_Snowed-In-Saturday_en_description.txt",
+    "video_file": "2026-12-12_am_Snowed-In-Saturday.mp4",
+    "lang": "en",
+    "video_id": "tcYVoVi3xNM",
+    "url": "https://youtu.be/tcYVoVi3xNM",
+    "title": "snowy day lofi ❄ snowed in on a saturday, the lake frozen white | cozy beats for staying in",
+    "privacy": "private",
+    "publish_at": "2026-12-12T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-11T17:46:58+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-12_am_Snowed-In-Saturday_ja_description.txt",
+    "video_file": "2026-12-12_am_Snowed-In-Saturday.mp4",
+    "lang": "ja",
+    "video_id": "lqtMh_bb1TE",
+    "url": "https://youtu.be/lqtMh_bb1TE",
+    "title": "雪の日のlofi ❄ 雪に閉じこめられた土曜日、凍った湖｜おうち時間のBGM",
+    "privacy": "private",
+    "publish_at": "2026-12-12T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-11T17:47:08+00:00",
+    "playlist_keys": [
+      "cozy",
+      "winter"
+    ],
+    "playlists": [
+      "おうち時間 lofi 🛋 のんびり過ごすリラックスBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-12_mid_Solstice-Dumplings_en_description.txt",
+    "video_file": "2026-12-12_mid_Solstice-Dumplings.mp4",
+    "lang": "en",
+    "video_id": "gwW5A_-GDNY",
+    "url": "https://youtu.be/gwW5A_-GDNY",
+    "title": "winter solstice night 🥣 warm comforting lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-12T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-11T17:47:22+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-12_mid_Solstice-Dumplings_ja_description.txt",
+    "video_file": "2026-12-12_mid_Solstice-Dumplings.mp4",
+    "lang": "ja",
+    "video_id": "svxgyBaj0qo",
+    "url": "https://youtu.be/svxgyBaj0qo",
+    "title": "冬至の夜 🥣 あたたかく癒されるlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-12T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-11T17:47:35+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-12_pm_Old-Street-Corner_en_description.txt",
+    "video_file": "2026-12-12_pm_Old-Street-Corner.mp4",
+    "lang": "en",
+    "video_id": "C-31kIXbsp4",
+    "url": "https://youtu.be/C-31kIXbsp4",
+    "title": "old street corner 🧱 nostalgic walking lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-12T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-11T17:47:46+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals"
+    ]
+  },
+  {
+    "file": "2026-12-12_pm_Old-Street-Corner_ja_description.txt",
+    "video_file": "2026-12-12_pm_Old-Street-Corner.mp4",
+    "lang": "ja",
+    "video_id": "ZrVXdcWyj40",
+    "url": "https://youtu.be/ZrVXdcWyj40",
+    "title": "古い街角 🧱 なつかしい散歩lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-12T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-11T17:47:55+00:00",
+    "playlist_keys": [
+      "study"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM"
+    ]
   }
 ]
