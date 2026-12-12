@@ -3824,5 +3824,117 @@
     "playlists": [
       "勉強・集中用 lofi 📚 歌なし作業用BGM"
     ]
+  },
+  {
+    "file": "2026-12-13_am_Wrapping-Paper-Sunday_en_description.txt",
+    "video_file": "2026-12-13_am_Wrapping-Paper-Sunday.mp4",
+    "lang": "en",
+    "video_id": "z2GEmdZi4n4",
+    "url": "https://youtu.be/z2GEmdZi4n4",
+    "title": "calm christmas lofi 🎁 a quiet sunday of wrapping paper and ribbon",
+    "privacy": "private",
+    "publish_at": "2026-12-13T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-12T16:42:21+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "Cozy Home Lofi 🛋 relaxing beats for staying in",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-13_am_Wrapping-Paper-Sunday_ja_description.txt",
+    "video_file": "2026-12-13_am_Wrapping-Paper-Sunday.mp4",
+    "lang": "ja",
+    "video_id": "wk_U2x__MAs",
+    "url": "https://youtu.be/wk_U2x__MAs",
+    "title": "静かなクリスマスlofi 🎁 包装紙とリボンの日曜日｜ラッピングBGM",
+    "privacy": "private",
+    "publish_at": "2026-12-13T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-12T16:42:31+00:00",
+    "playlist_keys": [
+      "cozy",
+      "christmas"
+    ],
+    "playlists": [
+      "おうち時間 lofi 🛋 のんびり過ごすリラックスBGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-13_mid_Above-the-Clouds_en_description.txt",
+    "video_file": "2026-12-13_mid_Above-the-Clouds.mp4",
+    "lang": "en",
+    "video_id": "KUfnpgTty-0",
+    "url": "https://youtu.be/KUfnpgTty-0",
+    "title": "window seat above the clouds ✈️ travel chill lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-13T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-12T16:42:36+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
+  },
+  {
+    "file": "2026-12-13_mid_Above-the-Clouds_ja_description.txt",
+    "video_file": "2026-12-13_mid_Above-the-Clouds.mp4",
+    "lang": "ja",
+    "video_id": "5v4VHIR7qIY",
+    "url": "https://youtu.be/5v4VHIR7qIY",
+    "title": "雲の上の窓側席 ✈️ 旅のチルlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-13T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-12T16:42:46+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-13_pm_First-Coffee-of-the-Year_en_description.txt",
+    "video_file": "2026-12-13_pm_First-Coffee-of-the-Year.mp4",
+    "lang": "en",
+    "video_id": "LiBK6gce9TI",
+    "url": "https://youtu.be/LiBK6gce9TI",
+    "title": "first coffee of the new year ☕ warm lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-13T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-12T16:42:55+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day"
+    ]
+  },
+  {
+    "file": "2026-12-13_pm_First-Coffee-of-the-Year_ja_description.txt",
+    "video_file": "2026-12-13_pm_First-Coffee-of-the-Year.mp4",
+    "lang": "ja",
+    "video_id": "ahyQ3PNv3vQ",
+    "url": "https://youtu.be/ahyQ3PNv3vQ",
+    "title": "新年最初のコーヒー ☕ あたたかいカフェlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-13T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-12T16:43:03+00:00",
+    "playlist_keys": [
+      "morning"
+    ],
+    "playlists": [
+      "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
+    ]
   }
 ]
