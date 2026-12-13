@@ -3936,5 +3936,125 @@
     "playlists": [
       "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM"
     ]
+  },
+  {
+    "file": "2026-12-14_am_Snow-Over-the-Skyline_en_description.txt",
+    "video_file": "2026-12-14_am_Snow-Over-the-Skyline.mp4",
+    "lang": "en",
+    "video_id": "4JsBfWAGYcA",
+    "url": "https://youtu.be/4JsBfWAGYcA",
+    "title": "work from home lofi ❄ snow falling over the skyline on a monday morning",
+    "privacy": "private",
+    "publish_at": "2026-12-14T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-13T20:51:13+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "Lofi for Study & Focus 📚 no vocals",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-14_am_Snow-Over-the-Skyline_ja_description.txt",
+    "video_file": "2026-12-14_am_Snow-Over-the-Skyline.mp4",
+    "lang": "ja",
+    "video_id": "ZyYDMJOcASg",
+    "url": "https://youtu.be/ZyYDMJOcASg",
+    "title": "在宅ワークlofi ❄ 月曜の朝、ビル街に降る雪｜作業用BGM",
+    "privacy": "private",
+    "publish_at": "2026-12-14T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-13T20:51:28+00:00",
+    "playlist_keys": [
+      "study",
+      "winter"
+    ],
+    "playlists": [
+      "勉強・集中用 lofi 📚 歌なし作業用BGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-14_mid_Snowy-Night-Tavern_en_description.txt",
+    "video_file": "2026-12-14_mid_Snowy-Night-Tavern.mp4",
+    "lang": "en",
+    "video_id": "T-W4U58uGEM",
+    "url": "https://youtu.be/T-W4U58uGEM",
+    "title": "snowy night tavern 🍷 cozy winter chill lofi",
+    "privacy": "private",
+    "publish_at": "2026-12-14T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-13T20:51:40+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-14_mid_Snowy-Night-Tavern_ja_description.txt",
+    "video_file": "2026-12-14_mid_Snowy-Night-Tavern.mp4",
+    "lang": "ja",
+    "video_id": "i0lKKKvqaU4",
+    "url": "https://youtu.be/i0lKKKvqaU4",
+    "title": "雪の夜の酒場 🍷 cozyな冬のチルlofi",
+    "privacy": "private",
+    "publish_at": "2026-12-14T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-13T20:51:49+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-14_pm_Evening-Lofi_en_description.txt",
+    "video_file": "2026-12-14_pm_Evening-Lofi.mp4",
+    "lang": "en",
+    "video_id": "PZkLNnC8l54",
+    "url": "https://youtu.be/PZkLNnC8l54",
+    "title": "evening lofi session • December 14, 2026 • 1 hour of chill beats",
+    "privacy": "private",
+    "publish_at": "2026-12-14T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-13T20:52:02+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-14_pm_Evening-Lofi_ja_description.txt",
+    "video_file": "2026-12-14_pm_Evening-Lofi.mp4",
+    "lang": "ja",
+    "video_id": "bCTOTEoN4G8",
+    "url": "https://youtu.be/bCTOTEoN4G8",
+    "title": "夜の lofi 🎧 2026/12/14｜作業用・勉強用BGM",
+    "privacy": "private",
+    "publish_at": "2026-12-14T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-13T20:52:14+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
   }
 ]
