@@ -5256,5 +5256,125 @@
       "夜の lofi 🌙 夜ふかしのためのチルBGM",
       "冬の lofi ❄ 寒い日のあたたかいBGM"
     ]
+  },
+  {
+    "file": "2026-12-25_am_Christmas-Morning-Light_en_description.txt",
+    "video_file": "2026-12-25_am_Christmas-Morning-Light.mp4",
+    "lang": "en",
+    "video_id": "sH6Hsr71LmA",
+    "url": "https://youtu.be/sH6Hsr71LmA",
+    "title": "christmas morning lofi ✨ wrapping paper everywhere | gentle beats for christmas day",
+    "privacy": "private",
+    "publish_at": "2026-12-25T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-24T22:28:22+00:00",
+    "playlist_keys": [
+      "morning",
+      "christmas"
+    ],
+    "playlists": [
+      "Morning Coffee Lofi ☕ bright beats to start the day",
+      "Christmas Lofi 🎄 cozy holiday beats"
+    ]
+  },
+  {
+    "file": "2026-12-25_am_Christmas-Morning-Light_ja_description.txt",
+    "video_file": "2026-12-25_am_Christmas-Morning-Light.mp4",
+    "lang": "ja",
+    "video_id": "KMG323UJeTE",
+    "url": "https://youtu.be/KMG323UJeTE",
+    "title": "クリスマスの朝lofi ✨ 床いっぱいの包装紙｜クリスマス当日のやさしいBGM",
+    "privacy": "private",
+    "publish_at": "2026-12-25T08:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-24T22:28:27+00:00",
+    "playlist_keys": [
+      "morning",
+      "christmas"
+    ],
+    "playlists": [
+      "朝のコーヒー lofi ☕ 一日をはじめる明るいBGM",
+      "クリスマス lofi 🎄 あたたかいホリデーBGM"
+    ]
+  },
+  {
+    "file": "2026-12-25_mid_Evening-Lofi_en_description.txt",
+    "video_file": "2026-12-25_mid_Evening-Lofi.mp4",
+    "lang": "en",
+    "video_id": "hwA4WaXsjpY",
+    "url": "https://youtu.be/hwA4WaXsjpY",
+    "title": "evening lofi session • December 25, 2026 • 1 hour of chill beats",
+    "privacy": "private",
+    "publish_at": "2026-12-25T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-24T22:28:35+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-25_mid_Evening-Lofi_ja_description.txt",
+    "video_file": "2026-12-25_mid_Evening-Lofi.mp4",
+    "lang": "ja",
+    "video_id": "adqkRwALKBg",
+    "url": "https://youtu.be/adqkRwALKBg",
+    "title": "夜の lofi 🎧 2026/12/25｜作業用・勉強用BGM",
+    "privacy": "private",
+    "publish_at": "2026-12-25T14:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-24T22:28:41+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
+  },
+  {
+    "file": "2026-12-25_pm_Evening-Lofi_en_description.txt",
+    "video_file": "2026-12-25_pm_Evening-Lofi.mp4",
+    "lang": "en",
+    "video_id": "pKBcma_rYQk",
+    "url": "https://youtu.be/pKBcma_rYQk",
+    "title": "evening lofi session • December 25, 2026 • 1 hour of chill beats",
+    "privacy": "private",
+    "publish_at": "2026-12-25T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-24T22:28:49+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "Late Night Lofi 🌙 chill beats for night owls",
+      "Winter Lofi ❄ warm beats for cold days"
+    ]
+  },
+  {
+    "file": "2026-12-25_pm_Evening-Lofi_ja_description.txt",
+    "video_file": "2026-12-25_pm_Evening-Lofi.mp4",
+    "lang": "ja",
+    "video_id": "jMMZuyADEAg",
+    "url": "https://youtu.be/jMMZuyADEAg",
+    "title": "夜の lofi 🎧 2026/12/25｜作業用・勉強用BGM",
+    "privacy": "private",
+    "publish_at": "2026-12-25T20:00:00+08:00",
+    "thumbnail": "set",
+    "uploaded_at": "2026-12-24T22:28:56+00:00",
+    "playlist_keys": [
+      "night",
+      "winter"
+    ],
+    "playlists": [
+      "夜の lofi 🌙 夜ふかしのためのチルBGM",
+      "冬の lofi ❄ 寒い日のあたたかいBGM"
+    ]
   }
 ]
